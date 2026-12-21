@@ -1,18 +1,25 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Link, NavLink } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 import { useTheme } from '../../context/ThemeContext';
+import { useNetwork } from '../../hooks/useNetwork';
+import { setAppLanguage } from '../../i18n';
 
 const NAV_ITEMS = [
-  { to: '/', label: 'Home' },
-  { to: '/map', label: 'Map' },
-  { to: '/assistant', label: 'Assistant' },
-  { to: '/alerts', label: 'Alerts' },
-  { to: '/safe-places', label: 'Safe Places' },
-  { to: '/about', label: 'About' },
+  { to: '/', key: 'nav.home', fallback: 'Home' },
+  { to: '/map', key: 'nav.map', fallback: 'Map' },
+  { to: '/assistant', key: 'nav.assistant', fallback: 'Assistant' },
+  { to: '/alerts', key: 'nav.alerts', fallback: 'Alerts' },
+  { to: '/safe-places', key: 'nav.safePlaces', fallback: 'Safe Places' },
+  { to: '/about', key: 'nav.about', fallback: 'About' },
 ];
+
+const LANGS: ('en' | 'hi' | 'mr')[] = ['en', 'hi', 'mr'];
 
 export function Navbar() {
   const { theme, toggleTheme } = useTheme();
+  const isOnline = useNetwork();
+  const { t, i18n } = useTranslation();
   const [hidden, setHidden] = useState(false);
   const lastY = useRef(0);
 
@@ -62,19 +69,31 @@ export function Navbar() {
                 }`
               }
             >
-              {item.label}
+              {t(item.key, item.fallback)}
             </NavLink>
           ))}
         </nav>
 
         <div className="flex items-center gap-1.5 md:gap-gutter-sm shrink-0">
+          <button
+            type="button"
+            onClick={() => {
+              const cur = (i18n.language || 'en').split('-')[0] as 'en' | 'hi' | 'mr';
+              const next = LANGS[(LANGS.indexOf(cur) + 1) % LANGS.length];
+              setAppLanguage(next);
+            }}
+            aria-label="Switch language (English, Hindi, Marathi)"
+            className="inline-flex items-center justify-center min-h-[40px] md:min-h-[44px] px-2.5 md:px-3 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant font-mono text-label-sm font-bold text-light-on-surface dark:text-dark-on-surface cursor-pointer"
+          >
+            {(i18n.language || 'en').split('-')[0].toUpperCase()}
+          </button>
           <Link
             to="/offline"
             className="hidden sm:inline-flex items-center gap-1.5 min-h-[44px] px-3 py-2 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface-variant dark:text-dark-on-surface-variant font-mono text-mono-md whitespace-nowrap hover:border-light-primary transition-colors duration-state-change"
-            title="View offline mode preview"
+            title="View offline mode status"
           >
-            <span className="w-2 h-2 rounded-full bg-risk-safe" />
-            <span>Online • Ward 4</span>
+            <span className={`w-2 h-2 rounded-full ${isOnline ? 'bg-risk-safe' : 'bg-risk-caution'}`} />
+            <span>{isOnline ? 'Online • Ward 4' : 'Offline • Saved'}</span>
           </Link>
 
           <button

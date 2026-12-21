@@ -1,7 +1,9 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 import { RiskBadge } from '../components/ui/RiskBadge';
 import { EyebrowHeading } from '../components/ui/EyebrowHeading';
+import { buildAlertsSpeech, isSpeechSupported, speakText, stopSpeech } from '../utils/speechUtils';
 
 const INITIAL_STEPS = [
   { id: 'water', label: 'Fill 20 L drinking water', done: true },
@@ -11,10 +13,23 @@ const INITIAL_STEPS = [
 ];
 
 export function AlertsPage() {
+  const { t, i18n } = useTranslation();
   const [filter, setFilter] = useState<'all' | 'active'>('all');
   const [markedSafe, setMarkedSafe] = useState(false);
   const [steps, setSteps] = useState(INITIAL_STEPS);
   const [queueState, setQueueState] = useState<'pending' | 'approved' | 'rejected'>('pending');
+  const [speaking, setSpeaking] = useState(false);
+
+  const handleReadAloud = async () => {
+    if (speaking) {
+      stopSpeech();
+      setSpeaking(false);
+      return;
+    }
+    setSpeaking(true);
+    await speakText(buildAlertsSpeech(steps), i18n.language);
+    setSpeaking(false);
+  };
 
   const doneCount = steps.filter((s) => s.done).length;
   const circumference = 157;
@@ -96,7 +111,19 @@ export function AlertsPage() {
             </a>
           </div>
 
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-2 flex-wrap">
+            {isSpeechSupported() && (
+              <button
+                type="button"
+                onClick={handleReadAloud}
+                className="inline-flex items-center gap-1.5 min-h-[44px] px-4 py-2 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface font-label text-label-md cursor-pointer"
+              >
+                <span className="material-symbols-outlined text-label-lg text-light-primary dark:text-dark-primary" aria-hidden="true">
+                  {speaking ? 'stop_circle' : 'volume_up'}
+                </span>
+                <span>{speaking ? t('alerts.stopReading', 'Stop reading') : t('alerts.readAloud', 'Read aloud')}</span>
+              </button>
+            )}
             <button
               type="button"
               onClick={() => setMarkedSafe(true)}
@@ -105,7 +132,7 @@ export function AlertsPage() {
               <span className="material-symbols-outlined text-label-lg" aria-hidden="true">
                 check_circle
               </span>
-              <span>{markedSafe ? 'Marked safe ✓' : 'I am safe'}</span>
+              <span>{markedSafe ? 'Marked safe ✓' : t('alerts.iAmSafe', 'I am safe')}</span>
             </button>
             <Link
               to="/sos"
@@ -114,7 +141,7 @@ export function AlertsPage() {
               <span className="material-symbols-outlined text-label-lg" aria-hidden="true">
                 sos
               </span>
-              <span>Need help</span>
+              <span>{t('alerts.needHelp', 'Need help')}</span>
             </Link>
           </div>
         </div>

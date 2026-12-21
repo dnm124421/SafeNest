@@ -1,7 +1,13 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { RiskBadge, RiskLevel } from '../components/ui/RiskBadge';
 import { LocationPrivacyCard } from '../components/domain/LocationPrivacyCard';
+import { useLocation } from '../hooks/useLocation';
+import { ManualAreaModal } from '../components/domain/ManualAreaModal';
+import { RealMap } from '../components/domain/RealMap';
+import { ContactList } from '../components/domain/ContactList';
+import { EmergencyFacility } from '../utils/bundledFacilities';
+import { fetchNearbyHelp } from '../utils/overpassClient';
 
 type ForecastRange = 'Today' | 'Tomorrow' | '7 days' | '30 days';
 type HazardLayer = 'heat' | 'flood' | 'air' | 'water';
@@ -74,9 +80,33 @@ const LAYER_DATA: Record<
 const RANGES: ForecastRange[] = ['Today', 'Tomorrow', '7 days', '30 days'];
 
 export function MapPage() {
+  const { location, source, setManualArea } = useLocation();
   const [range, setRange] = useState<ForecastRange>('Today');
   const [layer, setLayer] = useState<HazardLayer>('heat');
   const [search, setSearch] = useState('');
+  const [manualOpen, setManualOpen] = useState(false);
+
+  const mapLat = location?.lat ?? 18.5204;
+  const mapLon = location?.lon ?? 73.8567;
+  const [contacts, setContacts] = useState<EmergencyFacility[]>([]);
+  const [loadingContacts, setLoadingContacts] = useState(true);
+  const [contactSource, setContactSource] = useState<'live' | 'cache' | 'bundled'>('bundled');
+  const [cachedAt, setCachedAt] = useState<string | null>(null);
+
+  useEffect(() => {
+    let cancelled = false;
+    setLoadingContacts(true);
+    fetchNearbyHelp(mapLat, mapLon).then((res) => {
+      if (cancelled) return;
+      setContacts(res.contacts);
+      setContactSource(res.source);
+      setCachedAt(res.cachedAt);
+      setLoadingContacts(false);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [mapLat, mapLon]);
 
   const active = LAYER_DATA[layer];
   const notFound = search.trim().length > 0 && !'pune ward 4 lokmanya riverbank nala'.includes(search.trim().toLowerCase());
@@ -233,52 +263,32 @@ export function MapPage() {
                 </button>
               </div>
             ) : (
-              <div className="relative bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant rounded-2xl h-[280px] md:h-[540px] overflow-hidden shadow-sm">
-                <svg
-                  className="w-full h-full object-cover"
-                  viewBox="0 0 800 540"
-                  preserveAspectRatio="xMidYMid slice"
-                  aria-label="Pune Ward 4 risk map"
-                >
-                  <rect width="800" height="540" className="fill-light-surface-dim dark:fill-dark-surface" />
-                  <path
-                    d="M-20 380 Q220 315 440 370 T820 320"
-                    fill="none"
-                    stroke="#93C5FD"
-                    strokeWidth="28"
-                    strokeLinecap="round"
-                  />
-                  <path
-                    d="M120 0 L240 540 M520 0 L460 540 M0 210 L800 240"
-                    className="stroke-light-outline-variant dark:stroke-dark-outline-variant"
-                    strokeWidth="8"
-                  />
-                  <circle cx={active.zoneCx} cy={active.zoneCy} r="105" fill={active.zoneColor} opacity="0.2" />
-                  <circle
-                    cx={active.zoneCx}
-                    cy={active.zoneCy}
-                    r="12"
-                    fill={active.zoneColor}
-                    stroke="#FFFFFF"
-                    strokeWidth="3"
-                  />
-                  <circle cx="310" cy="275" r="24" fill="#1D4ED8" opacity="0.18" />
-                  <circle cx="310" cy="275" r="9" fill="#1D4ED8" stroke="#FFFFFF" strokeWidth="3" />
-                  <circle cx="215" cy="355" r="10" fill="#FACC15" stroke="#0F172A" strokeWidth="2.5" />
-                </svg>
+              <div className="relative bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant rounded-2xl h-[300px] md:h-[540px] overflow-hidden shadow-sm">
+                <RealMap
+                  lat={mapLat}
+                  lon={mapLon}
+                  contacts={contacts}
+                  onMapTap={(tapLat, tapLon) =>
+                    setManualArea(tapLat, tapLon, `${tapLat.toFixed(4)}, ${tapLon.toFixed(4)}`)
+                  }
+                />
 
                 {/* Frosted Status Pill */}
-                <div className="absolute top-3 left-3 md:top-4 md:left-4 bg-light-surface/95 dark:bg-dark-surface/95 backdrop-blur-md border border-light-outline-variant dark:border-dark-outline-variant rounded-full px-3 md:px-4 py-1.5 md:py-2 flex items-center gap-gutter-sm shadow-sm">
+                <button
+                  type="button"
+                  onClick={() => setManualOpen(true)}
+                  className="absolute top-3 left-12 md:top-4 md:left-12 z-[400] bg-light-surface/95 dark:bg-dark-surface/95 backdrop-blur-md border border-light-outline-variant dark:border-dark-outline-variant rounded-full px-3 md:px-4 py-1.5 md:py-2 flex items-center gap-gutter-sm shadow-sm cursor-pointer"
+                >
                   <span className="material-symbols-outlined text-label-lg text-light-primary dark:text-dark-primary" aria-hidden="true">
                     location_on
                   </span>
                   <span className="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface tabular-nums">
-                    Pune Ward 4 • {range} • Demo
+                    {location?.landmark || (source === 'gps' ? 'Live GPS' : 'Pune Ward 4')} • {range} • Demo
                   </span>
-                </div>
+                </button>
 
                 {/* Legend */}
-                <div className="absolute bottom-3 left-3 right-3 md:right-auto md:bottom-4 md:left-4 bg-light-surface/95 dark:bg-dark-surface/95 backdrop-blur-md border border-light-outline-variant dark:border-dark-outline-variant rounded-lg px-3 md:px-4 py-2 flex items-center justify-between md:justify-start gap-3 md:gap-gutter-lg shadow-sm">
+                <div className="absolute bottom-3 left-3 right-3 md:right-auto md:bottom-4 md:left-4 z-[400] bg-light-surface/95 dark:bg-dark-surface/95 backdrop-blur-md border border-light-outline-variant dark:border-dark-outline-variant rounded-lg px-3 md:px-4 py-2 flex items-center justify-between md:justify-start gap-3 md:gap-gutter-lg shadow-sm">
                   <span className="inline-flex items-center gap-1 font-label text-label-sm md:text-label-md text-light-on-surface dark:text-dark-on-surface">
                     <span className="material-symbols-outlined text-label-md md:text-label-lg text-risk-safe" aria-hidden="true">
                       check_circle
@@ -416,6 +426,14 @@ export function MapPage() {
           </aside>
         </div>
 
+        {/* Nearby Help Directory (Live Overpass / Cached / Bundled India) */}
+        <ContactList
+          contacts={contacts}
+          loading={loadingContacts}
+          source={contactSource}
+          cachedAt={cachedAt}
+        />
+
         {/* Thin Helpline Band */}
         <section className="border-t border-light-outline-variant dark:border-dark-outline-variant pt-gutter-md flex items-center justify-between gap-gutter-md flex-wrap">
           <span className="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
@@ -437,6 +455,11 @@ export function MapPage() {
           </div>
         </section>
       </main>
+      <ManualAreaModal
+        open={manualOpen}
+        onClose={() => setManualOpen(false)}
+        currentLandmark={location?.landmark}
+      />
     </div>
   );
 }

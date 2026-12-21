@@ -1,0 +1,38 @@
+{
+  "nav": {
+    "home": "Home",
+    "map": "Map",
+    "assistant": "Assistant",
+    "alerts": "Alerts",
+    "safePlaces": "Safe Places",
+    "about": "About",
+    "reportSos": "Report / SOS"
+  },
+  "hero": {
+    "eyebrow": "COMMUNITY CLIMATE SAFETY",
+    "titleLead": "Know the",
+    "titleAccent": "risk.",
+    "titleEnd": "Act in time.",
+    "subtitle": "Local heat, flood, and air alerts—checked by sensors and human coordinators.",
+    "checkArea": "Check my area",
+    "askSaathi": "Ask Saathi"
+  },
+  "alerts": {
+    "eyebrow": "ALERTS & ACTION PLAN",
+    "titleLead": "What's happening",
+    "titleAccent": "near you.",
+    "readAloud": "Read aloud",
+    "stopReading": "Stop reading",
+    "iAmSafe": "I am safe",
+    "needHelp": "Need help"
+  },
+  "sos": {
+    "title": "EMERGENCY SOS",
+    "subtitle": "Nothing is sent until you confirm. Hold the button for 3 seconds or call an emergency helpline directly.",
+    "pressSendNote": "You still need to press Send in your messaging app."
+  },
+  "offline": {
+    "banner": "You are offline. Showing saved data.",
+    "openCard": "Open Offline Card"
+  }
+}

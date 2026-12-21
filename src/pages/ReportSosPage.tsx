@@ -1,6 +1,10 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { EyebrowHeading } from '../components/ui/EyebrowHeading';
 import { LocationPrivacyCard } from '../components/domain/LocationPrivacyCard';
+import { useLocation } from '../hooks/useLocation';
+import { ManualAreaModal } from '../components/domain/ManualAreaModal';
+import { SOSButton } from '../components/domain/SOSButton';
+import { MedicalIdModal } from '../components/domain/MedicalIdModal';
 
 const PROBLEMS = [
   { id: 'waterlogging', label: 'Waterlogging', icon: 'water' },
@@ -12,6 +16,9 @@ const PROBLEMS = [
 ];
 
 export function ReportSosPage() {
+  const { location, source, error: locError } = useLocation();
+  const [manualAreaOpen, setManualAreaOpen] = useState(false);
+  const [medicalIdOpen, setMedicalIdOpen] = useState(false);
   const [sosState, setSosState] = useState<'ready' | 'holding' | 'sent'>('ready');
   const [countdown, setCountdown] = useState(3);
   const timerRef = useRef<number | null>(null);
@@ -129,6 +136,13 @@ export function ReportSosPage() {
         </div>
       </section>
 
+      {/* SMS / WhatsApp SOS Message Builder + Medical ID */}
+      <SOSButton
+        location={location}
+        onOpenManualArea={() => setManualAreaOpen(true)}
+        onOpenMedicalId={() => setMedicalIdOpen(true)}
+      />
+
       {/* Report a Problem (3-Step Process Strip) */}
       <section className="flex flex-col gap-gutter-md md:gap-gutter-lg">
         <EyebrowHeading
@@ -205,17 +219,27 @@ export function ReportSosPage() {
                   Pin location
                 </h3>
               </div>
-              <span className="font-label text-label-md text-risk-safe font-semibold">GPS locked</span>
+              <span className="font-label text-label-md text-risk-safe font-semibold">
+                {source === 'manual' ? 'Manual area' : location ? 'GPS locked' : 'Location needed'}
+              </span>
             </div>
             <LocationPrivacyCard
               img="/images/report_sos_desktop/image_1.png"
-              title="Ward 4 • Near Nala Crossing"
-              description="Share exact GPS with coordinator only when you tap Send."
+              title={
+                location
+                  ? location.landmark || `${location.lat.toFixed(4)}, ${location.lon.toFixed(4)}`
+                  : 'Location not set'
+              }
+              description={locError || 'Share exact GPS with coordinator only when you tap Send.'}
               checkboxLabel="Share exact GPS with coordinator"
             />
-            <p className="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
-              Ward 4 • Near Nala Crossing
-            </p>
+            <button
+              type="button"
+              onClick={() => setManualAreaOpen(true)}
+              className="self-start font-label text-label-md text-light-primary dark:text-dark-primary hover:underline cursor-pointer"
+            >
+              {location ? 'Change area manually →' : 'Enter area manually →'}
+            </button>
           </div>
 
           {/* Step 3: Note + Send Report + Confirmation */}
@@ -337,6 +361,13 @@ export function ReportSosPage() {
           </button>
         </section>
       </div>
+
+      <ManualAreaModal
+        open={manualAreaOpen}
+        onClose={() => setManualAreaOpen(false)}
+        currentLandmark={location?.landmark}
+      />
+      <MedicalIdModal open={medicalIdOpen} onClose={() => setMedicalIdOpen(false)} />
     </main>
   );
 }

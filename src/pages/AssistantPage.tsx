@@ -1,5 +1,7 @@
 import React, { useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import { RiskBadge, RiskLevel } from '../components/ui/RiskBadge';
+import { setAppLanguage } from '../i18n';
 
 interface AnswerPreset {
   prompt: string;
@@ -53,14 +55,16 @@ const PRESETS: AnswerPreset[] = [
   },
 ];
 
-const LANGS = ['EN', 'HI', 'MR'] as const;
+const LANGS = ['en', 'hi', 'mr'] as const;
 
 export function AssistantPage() {
+  const { i18n } = useTranslation();
   const [selected, setSelected] = useState<AnswerPreset>(PRESETS[0]);
   const [query, setQuery] = useState('');
-  const [langIdx, setLangIdx] = useState(0);
   const [sentPhone, setSentPhone] = useState(false);
   const [helpful, setHelpful] = useState(false);
+  const curLang = ((i18n.language || 'en').split('-')[0] as 'en' | 'hi' | 'mr');
+  const langIdx = Math.max(0, LANGS.indexOf(curLang));
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -372,14 +376,14 @@ export function AssistantPage() {
           >
             <button
               type="button"
-              onClick={() => setLangIdx((i) => (i + 1) % LANGS.length)}
+              onClick={() => setAppLanguage(LANGS[(langIdx + 1) % LANGS.length])}
               aria-label="Switch language"
               className="inline-flex items-center gap-1 min-h-[48px] px-3 rounded-full bg-light-surface-container dark:bg-dark-surface-container font-label text-label-md text-light-on-surface dark:text-dark-on-surface shrink-0 cursor-pointer"
             >
               <span className="material-symbols-outlined text-label-lg text-light-primary dark:text-dark-primary" aria-hidden="true">
                 translate
               </span>
-              <span>{LANGS[langIdx]}</span>
+              <span>{LANGS[langIdx].toUpperCase()}</span>
             </button>
             <input
               type="text"

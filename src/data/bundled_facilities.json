@@ -1,0 +1,2199 @@
+﻿[
+    {
+        "id":  "bf-cmc-vellore",
+        "name":  "Christian Medical College (CMC) Vellore",
+        "category":  "hospital",
+        "lat":  12.9226,
+        "lon":  79.1366,
+        "phone":  "+91 416 228 1000",
+        "country_code":  "IN",
+        "notes":  "Tertiary trauma centre, 24/7 emergency"
+    },
+    {
+        "id":  "bf-apollo-greams-chennai",
+        "name":  "Apollo Hospitals, Greams Road, Chennai",
+        "category":  "hospital",
+        "lat":  13.0612,
+        "lon":  80.2438,
+        "phone":  "+91 44 2829 3333",
+        "country_code":  "IN",
+        "notes":  "Trauma + cardiac unit"
+    },
+    {
+        "id":  "bf-miot-chennai",
+        "name":  "MIOT International, Chennai",
+        "category":  "hospital",
+        "lat":  13.0226,
+        "lon":  80.1899,
+        "phone":  "+91 44 4200 2288",
+        "country_code":  "IN",
+        "notes":  "Multi-specialty, 24/7 emergency"
+    },
+    {
+        "id":  "bf-srmc-porur-chennai",
+        "name":  "Sri Ramachandra Medical Centre, Chennai",
+        "category":  "hospital",
+        "lat":  13.0397,
+        "lon":  80.1535,
+        "phone":  "+91 44 4592 8500",
+        "country_code":  "IN",
+        "notes":  "Trauma centre, teaching hospital"
+    },
+    {
+        "id":  "bf-stanley-chennai",
+        "name":  "Govt. Stanley Medical College Hospital, Chennai",
+        "category":  "hospital",
+        "lat":  13.1066,
+        "lon":  80.2925,
+        "phone":  "+91 44 2528 9595",
+        "country_code":  "IN",
+        "notes":  "Government tertiary, free care"
+    },
+    {
+        "id":  "bf-rgggh-chennai",
+        "name":  "Rajiv Gandhi Govt General Hospital, Chennai",
+        "category":  "hospital",
+        "lat":  13.0825,
+        "lon":  80.275,
+        "phone":  "+91 44 2530 5000",
+        "country_code":  "IN",
+        "notes":  "Largest govt hospital in TN"
+    },
+    {
+        "id":  "bf-jipmer-puducherry",
+        "name":  "JIPMER, Puducherry",
+        "category":  "hospital",
+        "lat":  11.953,
+        "lon":  79.7714,
+        "phone":  "+91 413 2272 380",
+        "country_code":  "IN",
+        "notes":  "Institute of national importance"
+    },
+    {
+        "id":  "bf-psg-coimbatore",
+        "name":  "PSG Hospitals, Coimbatore",
+        "category":  "hospital",
+        "lat":  11.0245,
+        "lon":  76.9637,
+        "phone":  "+91 422 2570 170",
+        "country_code":  "IN",
+        "notes":  "Multi-specialty, trauma"
+    },
+    {
+        "id":  "bf-kmch-coimbatore",
+        "name":  "Kovai Medical Center Hospital (KMCH), Coimbatore",
+        "category":  "hospital",
+        "lat":  11.015,
+        "lon":  76.97,
+        "phone":  "+91 422 4324 324",
+        "country_code":  "IN"
+    },
+    {
+        "id":  "bf-mmc-madurai",
+        "name":  "Madurai Medical College Hospital",
+        "category":  "hospital",
+        "lat":  9.918,
+        "lon":  78.1184,
+        "phone":  "+91 452 2532 535",
+        "country_code":  "IN"
+    },
+    {
+        "id":  "bf-tmc-tirunelveli",
+        "name":  "Tirunelveli Medical College Hospital",
+        "category":  "hospital",
+        "lat":  8.7139,
+        "lon":  77.7567,
+        "phone":  "+91 462 2572 733",
+        "country_code":  "IN"
+    },
+    {
+        "id":  "bf-trichy-govt",
+        "name":  "Govt. Mahatma Gandhi Memorial Hospital, Trichy",
+        "category":  "hospital",
+        "lat":  10.8175,
+        "lon":  78.6831,
+        "phone":  "+91 431 2700 088",
+        "country_code":  "IN"
+    },
+    {
+        "id":  "bf-salem-mkmmc",
+        "name":  "Mohan Kumaramangalam Medical College, Salem",
+        "category":  "hospital",
+        "lat":  11.6643,
+        "lon":  78.146,
+        "phone":  "+91 427 2383 684",
+        "country_code":  "IN"
+    },
+    {
+        "id":  "bf-erode-govt",
+        "name":  "Govt. Erode Medical College Hospital",
+        "category":  "hospital",
+        "lat":  11.341,
+        "lon":  77.7172,
+        "phone":  null,
+        "country_code":  "IN"
+    },
+    {
+        "id":  "bf-vellore-govt",
+        "name":  "Vellore Govt Medical College Hospital",
+        "category":  "hospital",
+        "lat":  12.9165,
+        "lon":  79.1325,
+        "phone":  null,
+        "country_code":  "IN"
+    },
+    {
+        "id":  "bf-chennai-cp",
+        "name":  "Chennai City Police Commissioner",
+        "category":  "police",
+        "lat":  13.0786,
+        "lon":  80.2806,
+        "phone":  "+91 44 2345 2300",
+        "country_code":  "IN"
+    },
+    {
+        "id":  "bf-aiims-delhi",
+        "name":  "AIIMS New Delhi",
+        "category":  "hospital",
+        "lat":  28.5672,
+        "lon":  77.21,
+        "phone":  "+91 11 2658 8500",
+        "country_code":  "IN",
+        "notes":  "National referral trauma centre"
+    },
+    {
+        "id":  "bf-safdarjung-delhi",
+        "name":  "Safdarjung Hospital, Delhi",
+        "category":  "hospital",
+        "lat":  28.5703,
+        "lon":  77.208,
+        "phone":  "+91 11 2673 0000",
+        "country_code":  "IN"
+    },
+    {
+        "id":  "bf-aiims-trauma-delhi",
+        "name":  "JPN Apex Trauma Centre, AIIMS Delhi",
+        "category":  "hospital",
+        "lat":  28.568,
+        "lon":  77.208,
+        "phone":  "+91 11 2659 3308",
+        "country_code":  "IN",
+        "notes":  "Apex trauma referral hospital"
+    },
+    {
+        "id":  "bf-sassoon-pune",
+        "name":  "Sassoon General Hospital, Pune",
+        "category":  "hospital",
+        "lat":  18.5314,
+        "lon":  73.8741,
+        "phone":  "+91 20 2612 8000",
+        "country_code":  "IN",
+        "notes":  "Maharashtra\u0027s largest govt hospital outside Mumbai, 24/7 trauma"
+    },
+    {
+        "id":  "bf-aiims-nagpur",
+        "name":  "GMCH / Mayo Hospital, Nagpur",
+        "category":  "hospital",
+        "lat":  21.1458,
+        "lon":  79.0882,
+        "phone":  "+91 712 276 0000",
+        "country_code":  "IN",
+        "notes":  "NH-44 corridor critical trauma centre, Vidarbha region"
+    },
+    {
+        "id":  "bf-kem-mumbai",
+        "name":  "KEM Hospital, Mumbai",
+        "category":  "hospital",
+        "lat":  19.0048,
+        "lon":  72.8412,
+        "phone":  "+91 22 2410 7000",
+        "country_code":  "IN"
+    },
+    {
+        "id":  "bf-sion-mumbai",
+        "name":  "Lokmanya Tilak (Sion) Hospital, Mumbai",
+        "category":  "hospital",
+        "lat":  19.0421,
+        "lon":  72.8615,
+        "phone":  "+91 22 2407 6381",
+        "country_code":  "IN"
+    },
+    {
+        "id":  "bf-jss-mysuru",
+        "name":  "JSS Hospital, Mysuru",
+        "category":  "hospital",
+        "lat":  12.3089,
+        "lon":  76.6444,
+        "phone":  "+91 821 254 8400",
+        "country_code":  "IN",
+        "notes":  "Mysuruâ€“Ooty NH-181 corridor, 24/7 emergency"
+    },
+    {
+        "id":  "bf-wenlock-mangalore",
+        "name":  "Wenlock District Hospital, Mangalore",
+        "category":  "hospital",
+        "lat":  12.8677,
+        "lon":  74.842,
+        "phone":  "+91 824 242 1782",
+        "country_code":  "IN",
+        "notes":  "Coastal Karnataka main govt hospital, NH-75 corridor"
+    },
+    {
+        "id":  "bf-kims-hubli",
+        "name":  "KIMS Hospital, Hubli",
+        "category":  "hospital",
+        "lat":  15.3647,
+        "lon":  75.124,
+        "phone":  "+91 836 237 5000",
+        "country_code":  "IN",
+        "notes":  "North Karnataka hub, NH-48 / NH-67 junction"
+    },
+    {
+        "id":  "bf-nimhans-bengaluru",
+        "name":  "NIMHANS, Bengaluru",
+        "category":  "hospital",
+        "lat":  12.941,
+        "lon":  77.5944,
+        "phone":  "+91 80 2699 5001",
+        "country_code":  "IN"
+    },
+    {
+        "id":  "bf-manipal-blr",
+        "name":  "Manipal Hospital, Old Airport Road, Bengaluru",
+        "category":  "hospital",
+        "lat":  12.9594,
+        "lon":  77.6491,
+        "phone":  "+91 80 2502 4444",
+        "country_code":  "IN"
+    },
+    {
+        "id":  "bf-victoria-bengaluru",
+        "name":  "Victoria Hospital, Bengaluru",
+        "category":  "hospital",
+        "lat":  12.9605,
+        "lon":  77.5742,
+        "phone":  "+91 80 2670 1150",
+        "country_code":  "IN"
+    },
+    {
+        "id":  "bf-nims-hyderabad",
+        "name":  "NIMS Hyderabad",
+        "category":  "hospital",
+        "lat":  17.4297,
+        "lon":  78.4439,
+        "phone":  "+91 40 2348 9000",
+        "country_code":  "IN"
+    },
+    {
+        "id":  "bf-osmania-hyderabad",
+        "name":  "Osmania General Hospital, Hyderabad",
+        "category":  "hospital",
+        "lat":  17.3823,
+        "lon":  78.4778,
+        "phone":  "+91 40 2460 0146",
+        "country_code":  "IN"
+    },
+    {
+        "id":  "bf-pgimer-chandigarh",
+        "name":  "PGIMER Chandigarh",
+        "category":  "hospital",
+        "lat":  30.7651,
+        "lon":  76.7745,
+        "phone":  "+91 172 2755 555",
+        "country_code":  "IN"
+    },
+    {
+        "id":  "bf-cmc-ludhiana",
+        "name":  "Christian Medical College, Ludhiana",
+        "category":  "hospital",
+        "lat":  30.9101,
+        "lon":  75.8573,
+        "phone":  "+91 161 2115 555",
+        "country_code":  "IN"
+    },
+    {
+        "id":  "bf-gmch-guwahati",
+        "name":  "Gauhati Medical College Hospital (GMCH)",
+        "category":  "hospital",
+        "lat":  26.1785,
+        "lon":  91.7396,
+        "phone":  "+91 361 252 7182",
+        "country_code":  "IN",
+        "notes":  "Largest government hospital in Assam, 24/7 trauma"
+    },
+    {
+        "id":  "bf-aiims-guwahati",
+        "name":  "AIIMS Guwahati",
+        "category":  "hospital",
+        "lat":  26.1308,
+        "lon":  91.6742,
+        "phone":  "+91 361 2332 100",
+        "country_code":  "IN",
+        "notes":  "Central government hospital, emergency department"
+    },
+    {
+        "id":  "bf-gnrc-guwahati",
+        "name":  "GNRC Hospital, Dispur, Guwahati",
+        "category":  "hospital",
+        "lat":  26.1226,
+        "lon":  91.7974,
+        "phone":  "+91 361 233 7777",
+        "country_code":  "IN",
+        "notes":  "Multi-specialty, 24/7 emergency"
+    },
+    {
+        "id":  "bf-amch-dibrugarh",
+        "name":  "Assam Medical College Hospital, Dibrugarh",
+        "category":  "hospital",
+        "lat":  27.4717,
+        "lon":  94.9147,
+        "phone":  "+91 373 232 0649",
+        "country_code":  "IN",
+        "notes":  "Major referral hospital for East Assam"
+    },
+    {
+        "id":  "bf-jorhat-mc",
+        "name":  "Jorhat Medical College Hospital",
+        "category":  "hospital",
+        "lat":  26.7508,
+        "lon":  94.2207,
+        "phone":  "+91 376 232 0444",
+        "country_code":  "IN",
+        "notes":  "Central Assam referral hospital"
+    },
+    {
+        "id":  "bf-silchar-mc",
+        "name":  "Silchar Medical College Hospital",
+        "category":  "hospital",
+        "lat":  24.8388,
+        "lon":  92.7969,
+        "phone":  "+91 3842 262 046",
+        "country_code":  "IN",
+        "notes":  "Barak Valley tertiary care"
+    },
+    {
+        "id":  "bf-kgh-visakhapatnam",
+        "name":  "King George Hospital, Visakhapatnam",
+        "category":  "hospital",
+        "lat":  17.7231,
+        "lon":  83.3136,
+        "phone":  "+91 891 256 4024",
+        "country_code":  "IN",
+        "notes":  "Largest govt hospital in AP, 24/7 trauma"
+    },
+    {
+        "id":  "bf-ggh-vijayawada",
+        "name":  "Govt General Hospital, Vijayawada",
+        "category":  "hospital",
+        "lat":  16.5063,
+        "lon":  80.6315,
+        "phone":  "+91 866 257 0700",
+        "country_code":  "IN"
+    },
+    {
+        "id":  "bf-ggh-guntur",
+        "name":  "Govt General Hospital, Guntur",
+        "category":  "hospital",
+        "lat":  16.3067,
+        "lon":  80.4365,
+        "phone":  "+91 863 235 2591",
+        "country_code":  "IN"
+    },
+    {
+        "id":  "bf-trihms-naharlagun",
+        "name":  "Tomo Riba Institute of Health \u0026 Medical Sciences, Naharlagun",
+        "category":  "hospital",
+        "lat":  27.102,
+        "lon":  93.689,
+        "phone":  null,
+        "country_code":  "IN",
+        "notes":  "Only medical college in Arunachal Pradesh"
+    },
+    {
+        "id":  "bf-pmch-patna",
+        "name":  "Patna Medical College Hospital (PMCH)",
+        "category":  "hospital",
+        "lat":  25.6097,
+        "lon":  85.1376,
+        "phone":  "+91 612 267 0341",
+        "country_code":  "IN",
+        "notes":  "Largest govt hospital in Bihar"
+    },
+    {
+        "id":  "bf-aiims-patna",
+        "name":  "AIIMS Patna",
+        "category":  "hospital",
+        "lat":  25.5662,
+        "lon":  84.9524,
+        "phone":  "+91 612 245 1070",
+        "country_code":  "IN"
+    },
+    {
+        "id":  "bf-aiims-raipur",
+        "name":  "AIIMS Raipur",
+        "category":  "hospital",
+        "lat":  21.25,
+        "lon":  81.6033,
+        "phone":  "+91 771 257 3714",
+        "country_code":  "IN",
+        "notes":  "Central govt tertiary hospital, Chhattisgarh"
+    },
+    {
+        "id":  "bf-ambedkar-hospital-raipur",
+        "name":  "Dr BR Ambedkar Memorial Hospital, Raipur",
+        "category":  "hospital",
+        "lat":  21.2514,
+        "lon":  81.6296,
+        "phone":  "+91 771 222 5234",
+        "country_code":  "IN"
+    },
+    {
+        "id":  "bf-gmch-goa",
+        "name":  "Goa Medical College \u0026 Hospital, Bambolim",
+        "category":  "hospital",
+        "lat":  15.4644,
+        "lon":  73.8542,
+        "phone":  "+91 832 245 8727",
+        "country_code":  "IN",
+        "notes":  "Only govt medical college in Goa, 24/7 A\u0026E"
+    },
+    {
+        "id":  "bf-civil-hospital-ahmedabad",
+        "name":  "Civil Hospital Ahmedabad",
+        "category":  "hospital",
+        "lat":  23.0225,
+        "lon":  72.5714,
+        "phone":  "+91 79 2268 3721",
+        "country_code":  "IN",
+        "notes":  "Gujarat\u0027s largest public hospital, trauma unit"
+    },
+    {
+        "id":  "bf-surat-civil",
+        "name":  "New Civil Hospital Surat",
+        "category":  "hospital",
+        "lat":  21.1949,
+        "lon":  72.8259,
+        "phone":  "+91 261 224 5001",
+        "country_code":  "IN"
+    },
+    {
+        "id":  "bf-ssg-vadodara",
+        "name":  "Sayajirao General (SSG) Hospital, Vadodara",
+        "category":  "hospital",
+        "lat":  22.301,
+        "lon":  73.1812,
+        "phone":  "+91 265 223 3333",
+        "country_code":  "IN"
+    },
+    {
+        "id":  "bf-aiims-rajkot",
+        "name":  "AIIMS Rajkot",
+        "category":  "hospital",
+        "lat":  22.2623,
+        "lon":  70.8491,
+        "phone":  null,
+        "country_code":  "IN",
+        "notes":  "Saurashtra region tertiary referral"
+    },
+    {
+        "id":  "bf-pgims-rohtak",
+        "name":  "PGIMS (Pt BD Sharma UHS) Rohtak",
+        "category":  "hospital",
+        "lat":  28.9021,
+        "lon":  76.5817,
+        "phone":  "+91 1262 213 280",
+        "country_code":  "IN",
+        "notes":  "Haryana\u0027s primary trauma referral hospital"
+    },
+    {
+        "id":  "bf-civil-hospital-ambala",
+        "name":  "Civil Hospital Ambala",
+        "category":  "hospital",
+        "lat":  30.3784,
+        "lon":  76.7769,
+        "phone":  null,
+        "country_code":  "IN"
+    },
+    {
+        "id":  "bf-igmc-shimla",
+        "name":  "Indira Gandhi Medical College (IGMC), Shimla",
+        "category":  "hospital",
+        "lat":  31.0896,
+        "lon":  77.1734,
+        "phone":  "+91 177 280 4251",
+        "country_code":  "IN",
+        "notes":  "Himachal Pradesh main referral hospital"
+    },
+    {
+        "id":  "bf-drpgmc-tanda",
+        "name":  "Dr Rajendra Prasad Govt Medical College, Kangra (Tanda)",
+        "category":  "hospital",
+        "lat":  32.0839,
+        "lon":  76.1477,
+        "phone":  "+91 1892 267 114",
+        "country_code":  "IN",
+        "notes":  "Largest hospital in HP hills, NH-154 corridor"
+    },
+    {
+        "id":  "bf-rims-ranchi",
+        "name":  "Rajendra Institute of Medical Sciences (RIMS), Ranchi",
+        "category":  "hospital",
+        "lat":  23.3441,
+        "lon":  85.3096,
+        "phone":  "+91 651 254 5235",
+        "country_code":  "IN",
+        "notes":  "Jharkhand\u0027s apex govt hospital"
+    },
+    {
+        "id":  "bf-mgmch-jamshedpur",
+        "name":  "MGM Medical College Hospital, Jamshedpur",
+        "category":  "hospital",
+        "lat":  22.8046,
+        "lon":  86.2029,
+        "phone":  null,
+        "country_code":  "IN"
+    },
+    {
+        "id":  "bf-gmch-thiruvananthapuram",
+        "name":  "Govt Medical College Hospital, Thiruvananthapuram",
+        "category":  "hospital",
+        "lat":  8.5167,
+        "lon":  76.9552,
+        "phone":  "+91 471 252 8386",
+        "country_code":  "IN",
+        "notes":  "Kerala\u0027s apex referral trauma centre"
+    },
+    {
+        "id":  "bf-amrita-kochi",
+        "name":  "Amrita Institute of Medical Sciences, Kochi",
+        "category":  "hospital",
+        "lat":  9.9894,
+        "lon":  76.3177,
+        "phone":  "+91 484 285 1234",
+        "country_code":  "IN",
+        "notes":  "24/7 multi-specialty trauma"
+    },
+    {
+        "id":  "bf-gmch-kozhikode",
+        "name":  "Govt Medical College Hospital, Kozhikode",
+        "category":  "hospital",
+        "lat":  11.2588,
+        "lon":  75.7804,
+        "phone":  "+91 495 235 6277",
+        "country_code":  "IN",
+        "notes":  "North Kerala main referral"
+    },
+    {
+        "id":  "bf-hamidia-bhopal",
+        "name":  "Hamidia Hospital, Bhopal",
+        "category":  "hospital",
+        "lat":  23.2633,
+        "lon":  77.4003,
+        "phone":  "+91 755 254 0253",
+        "country_code":  "IN",
+        "notes":  "Madhya Pradesh apex govt hospital"
+    },
+    {
+        "id":  "bf-aiims-bhopal",
+        "name":  "AIIMS Bhopal",
+        "category":  "hospital",
+        "lat":  23.2833,
+        "lon":  77.4667,
+        "phone":  "+91 755 429 6000",
+        "country_code":  "IN"
+    },
+    {
+        "id":  "bf-myhospital-indore",
+        "name":  "MY Hospital (MGM Medical College), Indore",
+        "category":  "hospital",
+        "lat":  22.7196,
+        "lon":  75.8577,
+        "phone":  "+91 731 252 8900",
+        "country_code":  "IN",
+        "notes":  "Largest govt hospital in western MP"
+    },
+    {
+        "id":  "bf-mch-jabalpur",
+        "name":  "Medical College Hospital, Jabalpur",
+        "category":  "hospital",
+        "lat":  23.1765,
+        "lon":  79.9864,
+        "phone":  null,
+        "country_code":  "IN"
+    },
+    {
+        "id":  "bf-rims-imphal",
+        "name":  "Regional Institute of Medical Sciences (RIMS), Imphal",
+        "category":  "hospital",
+        "lat":  24.817,
+        "lon":  93.9368,
+        "phone":  "+91 385 241 5022",
+        "country_code":  "IN",
+        "notes":  "Manipur\u0027s apex referral hospital"
+    },
+    {
+        "id":  "bf-neigrihms-shillong",
+        "name":  "NEIGRIHMS, Shillong",
+        "category":  "hospital",
+        "lat":  25.5731,
+        "lon":  91.8933,
+        "phone":  "+91 364 253 8025",
+        "country_code":  "IN",
+        "notes":  "North-East India medical institute, Meghalaya"
+    },
+    {
+        "id":  "bf-civil-hospital-aizawl",
+        "name":  "Civil Hospital Aizawl",
+        "category":  "hospital",
+        "lat":  23.7275,
+        "lon":  92.7176,
+        "phone":  null,
+        "country_code":  "IN",
+        "notes":  "Mizoram\u0027s main govt hospital"
+    },
+    {
+        "id":  "bf-naha-kohima",
+        "name":  "Naga Hospital Authority, Kohima",
+        "category":  "hospital",
+        "lat":  25.6701,
+        "lon":  94.1098,
+        "phone":  null,
+        "country_code":  "IN",
+        "notes":  "Nagaland primary referral hospital"
+    },
+    {
+        "id":  "bf-aiims-bhubaneswar",
+        "name":  "AIIMS Bhubaneswar",
+        "category":  "hospital",
+        "lat":  20.2961,
+        "lon":  85.8245,
+        "phone":  "+91 674 247 6789",
+        "country_code":  "IN",
+        "notes":  "Odisha apex govt hospital, 24/7 trauma"
+    },
+    {
+        "id":  "bf-scb-cuttack",
+        "name":  "SCB Medical College Hospital, Cuttack",
+        "category":  "hospital",
+        "lat":  20.4536,
+        "lon":  85.883,
+        "phone":  "+91 671 241 4404",
+        "country_code":  "IN",
+        "notes":  "Odisha\u0027s largest hospital, major trauma centre"
+    },
+    {
+        "id":  "bf-sms-jaipur",
+        "name":  "SMS Hospital, Jaipur",
+        "category":  "hospital",
+        "lat":  26.9124,
+        "lon":  75.7873,
+        "phone":  "+91 141 256 0291",
+        "country_code":  "IN",
+        "notes":  "Rajasthan\u0027s largest public hospital, level 1 trauma"
+    },
+    {
+        "id":  "bf-aiims-jodhpur",
+        "name":  "AIIMS Jodhpur",
+        "category":  "hospital",
+        "lat":  26.2389,
+        "lon":  73.0243,
+        "phone":  "+91 291 263 3641",
+        "country_code":  "IN",
+        "notes":  "Western Rajasthan referral hospital"
+    },
+    {
+        "id":  "bf-jln-ajmer",
+        "name":  "JLN Hospital, Ajmer",
+        "category":  "hospital",
+        "lat":  26.4499,
+        "lon":  74.6399,
+        "phone":  null,
+        "country_code":  "IN",
+        "notes":  "Central Rajasthan govt hospital"
+    },
+    {
+        "id":  "bf-stnm-gangtok",
+        "name":  "STNM Hospital, Gangtok",
+        "category":  "hospital",
+        "lat":  27.3314,
+        "lon":  88.6138,
+        "phone":  "+91 3592 202 433",
+        "country_code":  "IN",
+        "notes":  "Sikkim\u0027s main referral hospital"
+    },
+    {
+        "id":  "bf-gbp-agartala",
+        "name":  "Govind Ballabh Pant Hospital, Agartala",
+        "category":  "hospital",
+        "lat":  23.8315,
+        "lon":  91.2868,
+        "phone":  "+91 381 232 3530",
+        "country_code":  "IN",
+        "notes":  "Tripura\u0027s apex govt hospital"
+    },
+    {
+        "id":  "bf-sgpgi-lucknow",
+        "name":  "SGPGI Lucknow",
+        "category":  "hospital",
+        "lat":  26.8543,
+        "lon":  80.9734,
+        "phone":  "+91 522 266 8700",
+        "country_code":  "IN",
+        "notes":  "UP\u0027s premier multi-specialty institute"
+    },
+    {
+        "id":  "bf-kgmu-lucknow",
+        "name":  "King George\u0027s Medical University (KGMU), Lucknow",
+        "category":  "hospital",
+        "lat":  26.8467,
+        "lon":  80.9462,
+        "phone":  "+91 522 225 8880",
+        "country_code":  "IN",
+        "notes":  "North India level 1 trauma centre"
+    },
+    {
+        "id":  "bf-bhu-ims-varanasi",
+        "name":  "BHU Institute of Medical Sciences, Varanasi",
+        "category":  "hospital",
+        "lat":  25.2677,
+        "lon":  82.9913,
+        "phone":  "+91 542 230 7311",
+        "country_code":  "IN"
+    },
+    {
+        "id":  "bf-sn-mc-agra",
+        "name":  "SN Medical College Hospital, Agra",
+        "category":  "hospital",
+        "lat":  27.1767,
+        "lon":  78.0081,
+        "phone":  "+91 562 252 4624",
+        "country_code":  "IN"
+    },
+    {
+        "id":  "bf-gsvm-kanpur",
+        "name":  "GSVM Medical College Hospital, Kanpur",
+        "category":  "hospital",
+        "lat":  26.4499,
+        "lon":  80.3319,
+        "phone":  "+91 512 252 8800",
+        "country_code":  "IN"
+    },
+    {
+        "id":  "bf-aiims-gorakhpur",
+        "name":  "AIIMS Gorakhpur",
+        "category":  "hospital",
+        "lat":  26.7606,
+        "lon":  83.3732,
+        "phone":  null,
+        "country_code":  "IN",
+        "notes":  "Eastern UP referral hospital"
+    },
+    {
+        "id":  "bf-llrm-meerut",
+        "name":  "LLRM Medical College Hospital, Meerut",
+        "category":  "hospital",
+        "lat":  28.9845,
+        "lon":  77.7064,
+        "phone":  null,
+        "country_code":  "IN",
+        "notes":  "Western UP main referral, NCR highway corridor"
+    },
+    {
+        "id":  "bf-aiims-rishikesh",
+        "name":  "AIIMS Rishikesh",
+        "category":  "hospital",
+        "lat":  30.0869,
+        "lon":  78.2768,
+        "phone":  "+91 135 247 1000",
+        "country_code":  "IN",
+        "notes":  "Uttarakhand primary referral, NH-58 corridor"
+    },
+    {
+        "id":  "bf-doon-hospital-dehradun",
+        "name":  "Doon Hospital, Dehradun",
+        "category":  "hospital",
+        "lat":  30.3165,
+        "lon":  78.0322,
+        "phone":  "+91 135 265 7630",
+        "country_code":  "IN"
+    },
+    {
+        "id":  "bf-base-hospital-haldwani",
+        "name":  "Govt Base Hospital, Haldwani",
+        "category":  "hospital",
+        "lat":  29.2183,
+        "lon":  79.513,
+        "phone":  null,
+        "country_code":  "IN",
+        "notes":  "Kumaon division main hospital, NH-109 corridor"
+    },
+    {
+        "id":  "bf-sskm-kolkata",
+        "name":  "SSKM (PG) Hospital, Kolkata",
+        "category":  "hospital",
+        "lat":  22.5378,
+        "lon":  88.3476,
+        "phone":  "+91 33 2223 1436",
+        "country_code":  "IN",
+        "notes":  "West Bengal apex trauma referral"
+    },
+    {
+        "id":  "bf-nrs-kolkata",
+        "name":  "NRS Medical College \u0026 Hospital, Kolkata",
+        "category":  "hospital",
+        "lat":  22.5622,
+        "lon":  88.3697,
+        "phone":  null,
+        "country_code":  "IN"
+    },
+    {
+        "id":  "bf-nbmc-siliguri",
+        "name":  "North Bengal Medical College Hospital, Siliguri",
+        "category":  "hospital",
+        "lat":  26.7271,
+        "lon":  88.3953,
+        "phone":  null,
+        "country_code":  "IN",
+        "notes":  "North Bengal and Sikkim highway coverage"
+    },
+    {
+        "id":  "bf-skims-srinagar",
+        "name":  "SKIMS, Srinagar",
+        "category":  "hospital",
+        "lat":  34.0837,
+        "lon":  74.8057,
+        "phone":  "+91 194 242 0045",
+        "country_code":  "IN",
+        "notes":  "J\u0026K\u0027s premier medical institute"
+    },
+    {
+        "id":  "bf-smhs-srinagar",
+        "name":  "SMHS Hospital, Srinagar",
+        "category":  "hospital",
+        "lat":  34.078,
+        "lon":  74.795,
+        "phone":  null,
+        "country_code":  "IN",
+        "notes":  "Main trauma receiving hospital in Kashmir Valley"
+    },
+    {
+        "id":  "bf-gmc-jammu",
+        "name":  "Govt Medical College Hospital, Jammu",
+        "category":  "hospital",
+        "lat":  32.7266,
+        "lon":  74.857,
+        "phone":  "+91 191 254 0310",
+        "country_code":  "IN",
+        "notes":  "Jammu division primary referral"
+    },
+    {
+        "id":  "bf-snm-leh",
+        "name":  "SNM Hospital, Leh",
+        "category":  "hospital",
+        "lat":  34.1526,
+        "lon":  77.577,
+        "phone":  "+91 1982 252 014",
+        "country_code":  "IN",
+        "notes":  "Only major hospital in Ladakh, high-altitude trauma"
+    },
+    {
+        "id":  "bf-gbpant-portblair",
+        "name":  "GB Pant Hospital, Port Blair",
+        "category":  "hospital",
+        "lat":  11.6756,
+        "lon":  92.7462,
+        "phone":  "+91 3192 233 422",
+        "country_code":  "IN",
+        "notes":  "Andaman \u0026 Nicobar Islands main hospital"
+    },
+    {
+        "id":  "bf-police-chennai",
+        "name":  "Chennai City Police Station (Greams Road)",
+        "category":  "police",
+        "lat":  13.0612,
+        "lon":  80.2438,
+        "phone":  "+91 44 2345 2300",
+        "country_code":  "IN",
+        "notes":  "Greams Road division headquarters"
+    },
+    {
+        "id":  "bf-amb-chennai",
+        "name":  "Chennai 108 Emergency Ambulance",
+        "category":  "ambulance",
+        "lat":  13.0612,
+        "lon":  80.2438,
+        "phone":  "108",
+        "country_code":  "IN",
+        "notes":  "National ambulance service, 24/7"
+    },
+    {
+        "id":  "bf-police-blr",
+        "name":  "Bengaluru City Police BTM Layout Station",
+        "category":  "police",
+        "lat":  12.9716,
+        "lon":  77.5946,
+        "phone":  "+91 80 2294 2000",
+        "country_code":  "IN",
+        "notes":  "BTM Layout police station"
+    },
+    {
+        "id":  "bf-amb-blr",
+        "name":  "Bengaluru 108 Emergency Ambulance Station",
+        "category":  "ambulance",
+        "lat":  12.9716,
+        "lon":  77.5946,
+        "phone":  "108",
+        "country_code":  "IN",
+        "notes":  "24/7 trauma response dispatch"
+    },
+    {
+        "id":  "bf-police-mumbai",
+        "name":  "Mumbai City Police Colaba Station",
+        "category":  "police",
+        "lat":  19.076,
+        "lon":  72.8777,
+        "phone":  "+91 22 2285 2888",
+        "country_code":  "IN",
+        "notes":  "Colaba police division"
+    },
+    {
+        "id":  "bf-amb-mumbai",
+        "name":  "Mumbai 108 Emergency Ambulance Service",
+        "category":  "ambulance",
+        "lat":  19.076,
+        "lon":  72.8777,
+        "phone":  "108",
+        "country_code":  "IN",
+        "notes":  "Sion base emergency ambulance"
+    },
+    {
+        "id":  "bf-nat-amb-in",
+        "name":  "National Ambulance â€” India",
+        "category":  "ambulance",
+        "lat":  28.6139,
+        "lon":  77.209,
+        "phone":  "108",
+        "country_code":  "IN",
+        "notes":  "National ambulance number for India"
+    },
+    {
+        "id":  "bf-nat-pol-in",
+        "name":  "National Police â€” India",
+        "category":  "police",
+        "lat":  28.6139,
+        "lon":  77.209,
+        "phone":  "100",
+        "country_code":  "IN",
+        "notes":  "National police number for India"
+    },
+    {
+        "id":  "bf-nat-fir-in",
+        "name":  "National Fire/Rescue â€” India",
+        "category":  "ambulance",
+        "lat":  28.6139,
+        "lon":  77.209,
+        "phone":  "101",
+        "country_code":  "IN",
+        "notes":  "National fire number for India"
+    },
+    {
+        "id":  "osm_266877864",
+        "name":  "à¦‰à¦¤à§à¦¤à¦°à¦¾ à¦†à¦§à§à¦¨à¦¿à¦• à¦®à§‡à¦¡à¦¿à¦•à§‡à¦² à¦•à¦²à§‡à¦œ à¦“ à¦¹à¦¾à¦¸à¦ªà¦¾à¦¤à¦¾à¦²",
+        "category":  "hospital",
+        "lat":  23.8747993,
+        "lon":  90.396733,
+        "phone":  "+88028911600",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_307401529",
+        "name":  "Apollo Hospital",
+        "category":  "hospital",
+        "lat":  12.9263714,
+        "lon":  77.6765455,
+        "phone":  "+91-80-40222555",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_310910945",
+        "name":  "BM Hospital",
+        "category":  "hospital",
+        "lat":  12.9887616,
+        "lon":  80.1904116,
+        "phone":  "044-22670277",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_330070077",
+        "name":  "Dr. S. G. Rajarathinam Hospital",
+        "category":  "hospital",
+        "lat":  11.0095256,
+        "lon":  76.9619316,
+        "phone":  "+914222236730",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_343711683",
+        "name":  "Thrikkakara Municipal Co-operative Hospital",
+        "category":  "hospital",
+        "lat":  10.01816,
+        "lon":  76.34672,
+        "phone":  "+91 9400904730;0484 2955310",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_364425541",
+        "name":  "Gonoshastha Nagar Hospital",
+        "category":  "hospital",
+        "lat":  23.7434833,
+        "lon":  90.3825849,
+        "phone":  "+8801716-838078",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_364650995",
+        "name":  "MIOT International",
+        "category":  "hospital",
+        "lat":  13.0211808,
+        "lon":  80.1858412,
+        "phone":  "044 4200 2288",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_459464857",
+        "name":  "Ramakrishna Hospital",
+        "category":  "hospital",
+        "lat":  12.8500655,
+        "lon":  77.6624706,
+        "phone":  "+918040800300",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_519549595",
+        "name":  "Chord Road Hospital Pvt Ltd",
+        "category":  "hospital",
+        "lat":  12.9981215,
+        "lon":  77.5404836,
+        "phone":  "+91-80-23225858;+91-80-23225868;+91-80-23225878",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_530353033",
+        "name":  "Pristline Hospital",
+        "category":  "hospital",
+        "lat":  12.9978931,
+        "lon":  77.5436127,
+        "phone":  "+91-80-41354444;+91-80-51270776",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_625856709",
+        "name":  "Manipal Northside Hospital",
+        "category":  "hospital",
+        "lat":  13.0011275,
+        "lon":  77.5639285,
+        "phone":  "080 2222 1111",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_761878048",
+        "name":  "Sri Charaka Ayurveda",
+        "category":  "hospital",
+        "lat":  17.2519673,
+        "lon":  80.1577268,
+        "phone":  "08742255082",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_766775275",
+        "name":  "City Hospital",
+        "category":  "hospital",
+        "lat":  17.2480698,
+        "lon":  80.1473508,
+        "phone":  "08742234559",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_766781686",
+        "name":  "SAI Maruthi",
+        "category":  "hospital",
+        "lat":  17.2483483,
+        "lon":  80.1462684,
+        "phone":  "9849999792",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_766788605",
+        "name":  "Spandana Heart Care Centre",
+        "category":  "hospital",
+        "lat":  17.2510535,
+        "lon":  80.14348,
+        "phone":  "087422 29000",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_772640044",
+        "name":  "Buggaveeti ENT",
+        "category":  "hospital",
+        "lat":  17.2477468,
+        "lon":  80.1497409,
+        "phone":  "08742223620",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_772727069",
+        "name":  "Narayana Hospital",
+        "category":  "hospital",
+        "lat":  17.2488031,
+        "lon":  80.1467813,
+        "phone":  "08742653733",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_772740827",
+        "name":  "Gangothri Hospital",
+        "category":  "hospital",
+        "lat":  17.2489854,
+        "lon":  80.1466483,
+        "phone":  "9396993474",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_773685620",
+        "name":  "Newlife",
+        "category":  "hospital",
+        "lat":  17.2521772,
+        "lon":  80.1440463,
+        "phone":  "08742222777",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_773687253",
+        "name":  "Cure Emergency Hospital",
+        "category":  "hospital",
+        "lat":  17.2522634,
+        "lon":  80.1444034,
+        "phone":  "0874222929",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_773692822",
+        "name":  "Sriraksha",
+        "category":  "hospital",
+        "lat":  17.2523413,
+        "lon":  80.1444172,
+        "phone":  "9951905940",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_784422997",
+        "name":  "Apollo",
+        "category":  "hospital",
+        "lat":  17.2502091,
+        "lon":  80.145292,
+        "phone":  "08742246872",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_894082495",
+        "name":  "Star Hospital",
+        "category":  "hospital",
+        "lat":  17.4156911,
+        "lon":  78.4454609,
+        "phone":  "040-44 777 777",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_898965110",
+        "name":  "Fernandez Hospital",
+        "category":  "hospital",
+        "lat":  17.3921498,
+        "lon":  78.4793651,
+        "phone":  "040 40222300",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_915724540",
+        "name":  "Kailash Hospital \u0026 Heart Institute",
+        "category":  "hospital",
+        "lat":  28.577404,
+        "lon":  77.3314139,
+        "phone":  "0120 244 4444",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_932056198",
+        "name":  "Partap Hospital Daba",
+        "category":  "hospital",
+        "lat":  30.8673205,
+        "lon":  75.8856798,
+        "phone":  "98883-98789",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_954623054",
+        "name":  "Sri Vinayaka Poly Clinic",
+        "category":  "hospital",
+        "lat":  12.939058,
+        "lon":  77.5510802,
+        "phone":  "080 2672 8455",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_1005544881",
+        "name":  "Mallya Audikesh Diagnostics Center",
+        "category":  "hospital",
+        "lat":  12.9815051,
+        "lon":  77.6011944,
+        "phone":  "+918022868423",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_1006462338",
+        "name":  "Mallige Medical Centre",
+        "category":  "hospital",
+        "lat":  12.985247,
+        "lon":  77.5803846,
+        "phone":  "080 2220 3333",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_1148496061",
+        "name":  "Chavakachcheri Base Hospital",
+        "category":  "hospital",
+        "lat":  9.6616371,
+        "lon":  80.1669594,
+        "phone":  "+94213215429",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_1152858038",
+        "name":  "Rajan Eye Care Hospital",
+        "category":  "hospital",
+        "lat":  13.0508335,
+        "lon":  80.2434416,
+        "phone":  "2834 0500/0300",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_1305481210",
+        "name":  "Ram Lal Kundan Lal Orthopaedic Hospital",
+        "category":  "hospital",
+        "lat":  28.6179569,
+        "lon":  77.2866841,
+        "phone":  "+91 11 4318 9000;+91 11 4318 9099",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_1356234984",
+        "name":  "Dr Kasbekar Sterling Hospital",
+        "category":  "hospital",
+        "lat":  19.0698454,
+        "lon":  72.9873953,
+        "phone":  "02266804444",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_1474819896",
+        "name":  "Citi Hospital",
+        "category":  "hospital",
+        "lat":  12.9956506,
+        "lon":  77.5510696,
+        "phone":  "+(91)-80-23131778",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_1496128734",
+        "name":  "à¦†à¦®à§‡à¦°à¦¿à¦•à¦¾à¦¨ à¦¸à§à¦ªà¦¾à¦°à¦¸à§à¦ªà§‡à¦¸à¦Ÿà¦¿à¦Ÿà¦¿ à¦¹à¦¾à¦¸à¦ªà¦¾à¦¤à¦¾à¦²",
+        "category":  "hospital",
+        "lat":  23.8704897,
+        "lon":  90.4035461,
+        "phone":  "+880 2 8932345, +880 2 8918319, +880 2 8918349, +880 2 8918395, +8806662617496, +8801921346125, +8801733559050",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_1598149460",
+        "name":  "Omni Hospital",
+        "category":  "hospital",
+        "lat":  17.3684777,
+        "lon":  78.5387483,
+        "phone":  "040 49871690;040 67369999",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_1617398469",
+        "name":  "Sri Maruthi hospital, Sheshadripuram",
+        "category":  "hospital",
+        "lat":  12.9926441,
+        "lon":  77.5742046,
+        "phone":  "080 2344 9632",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_1626529110",
+        "name":  "RIMS",
+        "category":  "hospital",
+        "lat":  8.6018701,
+        "lon":  76.992477,
+        "phone":  "+91-4722801396",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_1668719004",
+        "name":  "Begam Jan Hospital",
+        "category":  "hospital",
+        "lat":  33.6453694,
+        "lon":  73.1744526,
+        "phone":  "+923235380006",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_1685145232",
+        "name":  "Pariyaram Medical College Hospital",
+        "category":  "hospital",
+        "lat":  12.0712983,
+        "lon":  75.2935,
+        "phone":  "+91 497 2808111",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_1792049293",
+        "name":  "Sahil Hospital",
+        "category":  "hospital",
+        "lat":  30.8858752,
+        "lon":  75.8694319,
+        "phone":  "01612531164",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_1898593305",
+        "name":  "à¤†à¤°à¥‹à¤—à¥à¤¯ à¤†à¤¶à¥à¤°à¤®",
+        "category":  "hospital",
+        "lat":  27.7177828,
+        "lon":  85.3304899,
+        "phone":  "014412075",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_1954307174",
+        "name":  "Taluk Headquarters Hospital, vaikom",
+        "category":  "hospital",
+        "lat":  9.7502732,
+        "lon":  76.3899657,
+        "phone":  "+91-4829-231261",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_1985458243",
+        "name":  "CIWEC Hospital",
+        "category":  "hospital",
+        "lat":  27.7202714,
+        "lon":  85.3178811,
+        "phone":  "977-1-4424111, 4435232",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_2012808898",
+        "name":  "Aruna Hospital",
+        "category":  "hospital",
+        "lat":  16.9936982,
+        "lon":  81.77651,
+        "phone":  "+91 8639915338",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_2019362244",
+        "name":  "Cloud Nine Hospital",
+        "category":  "hospital",
+        "lat":  13.0078742,
+        "lon":  77.5625316,
+        "phone":  "9972999729",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_2165424708",
+        "name":  "à¤¬à¥à¤²à¥ à¤•à¥à¤°à¤¸ à¤…à¤¸à¥à¤ªà¤¤à¤¾à¤²",
+        "category":  "hospital",
+        "lat":  27.6937147,
+        "lon":  85.3152583,
+        "phone":  "014262027",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_2192962541",
+        "name":  "Hope Children\u0027s Hospital",
+        "category":  "hospital",
+        "lat":  17.4064283,
+        "lon":  78.4738814,
+        "phone":  "040 23223782;040 23223792;040 66069000",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_2289294093",
+        "name":  "Surya Sahyadri Hospital",
+        "category":  "hospital",
+        "lat":  18.521259,
+        "lon":  73.8556767,
+        "phone":  "02024574232",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_2318172256",
+        "name":  "Goyal MRI \u0026 Diagnostic Centre",
+        "category":  "hospital",
+        "lat":  28.5647144,
+        "lon":  77.1893283,
+        "phone":  "+91-11-40771234",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_2332686514",
+        "name":  "à¦¶à¦¹à§€à¦¦ à¦¤à¦¾à¦œà¦‰à¦¦à§à¦¦à§€à¦¨ à¦†à¦¹à¦®à§‡à¦¦ à¦®à§‡à¦¡à¦¿à¦•à§‡à¦² à¦•à¦²à§‡à¦œ à¦¹à¦¾à¦¸à¦ªà¦¾à¦¤à¦¾à¦²",
+        "category":  "hospital",
+        "lat":  23.9925472,
+        "lon":  90.4248042,
+        "phone":  "+8802224423306",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_2344024838",
+        "name":  "Bhumi Nursing Home \u0026 Echo Doppler Clinic",
+        "category":  "hospital",
+        "lat":  22.3036505,
+        "lon":  73.2047701,
+        "phone":  "(0265) 2426318",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_2344154059",
+        "name":  "Bhedarganj Upazila Health Complex",
+        "category":  "hospital",
+        "lat":  23.1988139,
+        "lon":  90.447782,
+        "phone":  "01730324551",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_2352095456",
+        "name":  "Asian Institute of Gastroenterology",
+        "category":  "hospital",
+        "lat":  17.4211366,
+        "lon":  78.4566557,
+        "phone":  "040 23378888",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_2365903278",
+        "name":  "Subodh Mitra Cancer Hospital and Research Centre",
+        "category":  "hospital",
+        "lat":  22.5728078,
+        "lon":  88.4134692,
+        "phone":  "03323352515",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_2418857836",
+        "name":  "Aziz bhati Hospital",
+        "category":  "hospital",
+        "lat":  32.5988327,
+        "lon":  74.0800958,
+        "phone":  "0539260101",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_2448144940",
+        "name":  "Ø­Ù…Ø²Ù‡ Ø±ÙˆØºØªÙˆÙ†",
+        "category":  "hospital",
+        "lat":  31.5408282,
+        "lon":  74.3138838,
+        "phone":  "+924237501597",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_2478662597",
+        "name":  "Nonamath Sub Center",
+        "category":  "hospital",
+        "lat":  21.8764139,
+        "lon":  88.1853849,
+        "phone":  "+9187 59 810923",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_2564422081",
+        "name":  "Ramakrishna Math and Ramakrishna Mission Sevashrama",
+        "category":  "hospital",
+        "lat":  27.572907,
+        "lon":  77.693199,
+        "phone":  "+91 9259271811",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_2595496255",
+        "name":  "St. Thomas Hospital, Chethipuzha",
+        "category":  "hospital",
+        "lat":  9.4626186,
+        "lon":  76.5524968,
+        "phone":  "+91 481 2723952;+91 481 2721797",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_459436210",
+        "name":  "Electronics City Police Station",
+        "category":  "police",
+        "lat":  12.839963,
+        "lon":  77.6631389,
+        "phone":  "+918022943469",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_568542955",
+        "name":  "Tourist Police Post",
+        "category":  "police",
+        "lat":  28.2117305,
+        "lon":  83.9573545,
+        "phone":  "061-462761, 100",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_801903654",
+        "name":  "Police Station, Ramapuram",
+        "category":  "police",
+        "lat":  9.7993343,
+        "lon":  76.6588351,
+        "phone":  "+914822260252",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_2004001910",
+        "name":  "Police Station Malviya Nagar",
+        "category":  "police",
+        "lat":  28.5306718,
+        "lon":  77.2045562,
+        "phone":  "+91-11-2669-1861;+91-11-2669-1862",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_2813667209",
+        "name":  "New Market Police Station",
+        "category":  "police",
+        "lat":  22.5627183,
+        "lon":  88.3541137,
+        "phone":  "+913322177397",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_2905467081",
+        "name":  "à¤œà¤¿à¤²à¥à¤²à¤¾ à¤ªà¥à¤°à¤¹à¤°à¥€ à¤•à¤¾à¤°à¥à¤¯à¤¾à¤²à¤¯",
+        "category":  "police",
+        "lat":  27.6689442,
+        "lon":  86.0502118,
+        "phone":  "+97749421199",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_2910501877",
+        "name":  "á€€á€¼á€Šá€·á€ºá€™á€¼á€„á€ºá€á€­á€¯á€„á€ºá€›á€²á€…á€á€”á€ºá€¸ Kyeemyindaing Police Station",
+        "category":  "police",
+        "lat":  16.8046611,
+        "lon":  96.1256566,
+        "phone":  "01 535 867",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_3076402989",
+        "name":  "I Town Law And Order Police Station",
+        "category":  "police",
+        "lat":  17.0009146,
+        "lon":  81.77106,
+        "phone":  "0883-2471033",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_3076402991",
+        "name":  "City Traffic Police Station \u0026 Circle Office",
+        "category":  "police",
+        "lat":  17.0057103,
+        "lon":  81.7788238,
+        "phone":  "0883-2442953, 2468050",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_3076402992",
+        "name":  "III Town Central Crime Station",
+        "category":  "police",
+        "lat":  17.0057577,
+        "lon":  81.7785657,
+        "phone":  "0883-2468050",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_3141259553",
+        "name":  "Gittikhadan Police Station",
+        "category":  "police",
+        "lat":  21.173675,
+        "lon":  79.0609179,
+        "phone":  "+91-712-2580127, +91-712-2566757",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_3143194649",
+        "name":  "Ambazari Police Station",
+        "category":  "police",
+        "lat":  21.1485857,
+        "lon":  79.0553787,
+        "phone":  "0712 256 1300",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_3151963990",
+        "name":  "Police Station-Ajni",
+        "category":  "police",
+        "lat":  21.1233991,
+        "lon":  79.0854254,
+        "phone":  "0712 264 6643",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_3197950622",
+        "name":  "RTO Office Mananthavady",
+        "category":  "police",
+        "lat":  11.749318,
+        "lon":  76.0174875,
+        "phone":  "+91-4935-227972",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_3247356200",
+        "name":  "Sardarnagar Police Station",
+        "category":  "police",
+        "lat":  23.0804289,
+        "lon":  72.620522,
+        "phone":  "+917922864345",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_3247518115",
+        "name":  "kalupur Police Station",
+        "category":  "police",
+        "lat":  23.0280667,
+        "lon":  72.5938493,
+        "phone":  "+917922167530",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_3259492034",
+        "name":  "Sonegao Police Station",
+        "category":  "police",
+        "lat":  21.0905381,
+        "lon":  79.0643585,
+        "phone":  "+91-712-2284110, +91-712-2566765",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_3259548870",
+        "name":  "Jaripatka Police Station",
+        "category":  "police",
+        "lat":  21.1886888,
+        "lon":  79.0918769,
+        "phone":  "+91-712-2640404",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_3259551325",
+        "name":  "Wadi Police Station",
+        "category":  "police",
+        "lat":  21.1473628,
+        "lon":  78.9914947,
+        "phone":  "+91-7104-220928, +91-7104-2566765",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_3261284228",
+        "name":  "RanaPratapnagar Police Station",
+        "category":  "police",
+        "lat":  21.1155372,
+        "lon":  79.0398337,
+        "phone":  "91-712-2222688, 2566826",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_3261287758",
+        "name":  "MIDC Police Station",
+        "category":  "police",
+        "lat":  21.1247647,
+        "lon":  79.011034,
+        "phone":  "+91-7104-237885, +91-7104-237935",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_3261307992",
+        "name":  "Yashodhara Nagar Police Station",
+        "category":  "police",
+        "lat":  21.1813328,
+        "lon":  79.1255862,
+        "phone":  "+91-712-2633575, +91-712-2633574",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_3261311871",
+        "name":  "Kalamana Police Station",
+        "category":  "police",
+        "lat":  21.1627994,
+        "lon":  79.1455904,
+        "phone":  "+91-712-2790021, +91-712-2790022",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_3261314468",
+        "name":  "Hudkeshwar Police Station",
+        "category":  "police",
+        "lat":  21.105796,
+        "lon":  79.1171854,
+        "phone":  "+91-712-2702306, +91-712-2702307",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_3513988390",
+        "name":  "Tourist Police Office",
+        "category":  "police",
+        "lat":  16.7735101,
+        "lon":  96.1616847,
+        "phone":  "01 378479",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_3664322656",
+        "name":  "Kadamtali Thana",
+        "category":  "police",
+        "lat":  23.6973198,
+        "lon":  90.4576916,
+        "phone":  "+88027419505 Ext.2406, 2407",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_3802231906",
+        "name":  "Chombala Police Station , Kunjippalli",
+        "category":  "police",
+        "lat":  11.6784684,
+        "lon":  75.5523936,
+        "phone":  "+91-496 250 4600",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_4126285089",
+        "name":  "á€›á€²á€…á€á€”á€ºá€¸ á€žá€¶á€á€½á€²;á€™á€¼á€”á€ºá€™á€¬á€”á€­á€¯á€„á€ºá€„á€¶ á€›á€²á€á€•á€ºá€–á€½á€²á€· (á€žá€¶á€á€½á€²)",
+        "category":  "police",
+        "lat":  18.4695053,
+        "lon":  94.3668913,
+        "phone":  "04365246",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_4308319495",
+        "name":  "R6 KUMARAN NAGAR POLICE STATION ",
+        "category":  "police",
+        "lat":  13.0283677,
+        "lon":  80.2163105,
+        "phone":  "044 2345 2629",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_4356781089",
+        "name":  "beniapukur police station",
+        "category":  "police",
+        "lat":  22.547021,
+        "lon":  88.3680459,
+        "phone":  "03322844770",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_4358665991",
+        "name":  "Armed police Force Gulma Gorkha",
+        "category":  "police",
+        "lat":  27.9848624,
+        "lon":  84.6398623,
+        "phone":  "064421366",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_4393034589",
+        "name":  "North Okkalapa Police Station / á€™á€¼á€±á€¬á€€á€ºá€¥á€€á€¹á€€á€œá€¬á€• á€›á€²á€…á€á€”á€ºá€¸",
+        "category":  "police",
+        "lat":  16.9075082,
+        "lon":  96.1553849,
+        "phone":  "+9599699384",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_4397119393",
+        "name":  "Samanabad Police Station",
+        "category":  "police",
+        "lat":  31.5402578,
+        "lon":  74.2994103,
+        "phone":  "+924237584310",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_4402150675",
+        "name":  "Chheda Nagar Police Station",
+        "category":  "police",
+        "lat":  19.0672141,
+        "lon":  72.9031566,
+        "phone":  "+912225259663",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_4424542678",
+        "name":  "chaitra cafe",
+        "category":  "police",
+        "lat":  19.03502,
+        "lon":  73.1009651,
+        "phone":  "+9190666227898",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_4443656796",
+        "name":  "Hulimavu Traffic Police Station",
+        "category":  "police",
+        "lat":  12.8565752,
+        "lon":  77.5889783,
+        "phone":  "080 2294 3030",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_4444115045",
+        "name":  "Chennamanakere Achukattu Police Station",
+        "category":  "police",
+        "lat":  12.9301326,
+        "lon":  77.5606044,
+        "phone":  "080 2294 3483",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_4444954749",
+        "name":  "G4 Vandavasi north police station",
+        "category":  "police",
+        "lat":  12.5068712,
+        "lon":  79.6045373,
+        "phone":  "+(91)4427272232",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_4445164494",
+        "name":  "Ananthapur 3 Town Police Station",
+        "category":  "police",
+        "lat":  14.6944081,
+        "lon":  77.5981275,
+        "phone":  "8554-275877",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_4445183306",
+        "name":  "Walajabad police station",
+        "category":  "police",
+        "lat":  12.7937471,
+        "lon":  79.8162163,
+        "phone":  "+(91)4427256044",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_4445204054",
+        "name":  "c3 police station Manimangalam",
+        "category":  "police",
+        "lat":  12.9163861,
+        "lon":  80.0398418,
+        "phone":  "+(91)4427178131",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_4445288963",
+        "name":  "Cheyur Police station",
+        "category":  "police",
+        "lat":  12.3517152,
+        "lon":  79.9975084,
+        "phone":  "+(91)4427531124",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_4445321697",
+        "name":  "anna nagar police superitendent station",
+        "category":  "police",
+        "lat":  12.8237772,
+        "lon":  79.6974277,
+        "phone":  "+(91)9952495164",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_4445352945",
+        "name":  "Chengalpatu AwPolice Station",
+        "category":  "police",
+        "lat":  12.6971397,
+        "lon":  79.9771626,
+        "phone":  "+91(044)â€“ 27432101",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_4445363957",
+        "name":  "Guduvancherry Police Station",
+        "category":  "police",
+        "lat":  12.8439226,
+        "lon":  80.0615864,
+        "phone":  "+91 (044 )â€“ 27465331",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_4445409369",
+        "name":  "Melmaruvathur Police Station",
+        "category":  "police",
+        "lat":  12.4316923,
+        "lon":  79.831919,
+        "phone":  "044 â€“ 27529241",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_4445425089",
+        "name":  "Mathur Police Station",
+        "category":  "police",
+        "lat":  12.3828409,
+        "lon":  78.4125514,
+        "phone":  "044 â€“ 27537728",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_4445488162",
+        "name":  "Otteri Police Station",
+        "category":  "police",
+        "lat":  13.0874523,
+        "lon":  80.2458786,
+        "phone":  "044 â€“ 22750987",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_4445555334",
+        "name":  "Tilakwadi Police Station",
+        "category":  "police",
+        "lat":  15.8359392,
+        "lon":  74.5015214,
+        "phone":  "080 2294 3346",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_4445594501",
+        "name":  "Belgaum Rural Police Station",
+        "category":  "police",
+        "lat":  15.8326557,
+        "lon":  74.5122929,
+        "phone":  "0831 240 5252",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_4445609610",
+        "name":  "Camp Police Station",
+        "category":  "police",
+        "lat":  15.8548335,
+        "lon":  74.5042006,
+        "phone":  "0831 240 5234",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_4445636770",
+        "name":  "Athani Police Station",
+        "category":  "police",
+        "lat":  16.7267221,
+        "lon":  75.0602213,
+        "phone":  "082892 51133",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_4445649977",
+        "name":  "Khade Bazar Police Station",
+        "category":  "police",
+        "lat":  15.8574546,
+        "lon":  74.5137166,
+        "phone":  "0831 240 5232",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_4445692144",
+        "name":  "Udyambag Police Station",
+        "category":  "police",
+        "lat":  15.8149752,
+        "lon":  74.4912244,
+        "phone":  "0831 240 5238",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_4445742628",
+        "name":  "DDU Nagar Police station",
+        "category":  "police",
+        "lat":  21.2515488,
+        "lon":  81.5954033,
+        "phone":  "+917712262501",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_4445756938",
+        "name":  "Police Station",
+        "category":  "police",
+        "lat":  15.8396242,
+        "lon":  74.5096425,
+        "phone":  "(91)-831-2405244",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_4445825097",
+        "name":  "Palur Police station",
+        "category":  "police",
+        "lat":  12.7676644,
+        "lon":  79.9034914,
+        "phone":  "044-27437100",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_4446242238",
+        "name":  "Devaraja Police Station",
+        "category":  "police",
+        "lat":  12.3129194,
+        "lon":  76.6494717,
+        "phone":  "0821-2418306",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_4446249554",
+        "name":  "Police Station",
+        "category":  "police",
+        "lat":  12.308414,
+        "lon":  76.667319,
+        "phone":  "0821-2418308",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    },
+    {
+        "id":  "osm_4446264859",
+        "name":  "Udayagiri Police Station",
+        "category":  "police",
+        "lat":  12.3266904,
+        "lon":  76.6809447,
+        "phone":  "0821-2418309",
+        "country_code":  "IN",
+        "notes":  "OpenStreetMap (crowdsourced â€” not hand-verified)"
+    }
+]

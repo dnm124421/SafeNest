@@ -1,7 +1,11 @@
 import React from 'react';
 import { RiskBadge } from '../components/ui/RiskBadge';
+import { getLastSyncLabel } from '../utils/offlineDB';
+import { getEmergencyNumbers } from '../utils/emergencyNumbers';
 
 export function OfflinePage() {
+  const savedTime = getLastSyncLabel() || '10:30';
+  const nums = getEmergencyNumbers('IN');
   return (
     <main className="flex-1 flex items-center justify-center px-page-margin py-gutter-xl">
       <section className="max-w-lg w-full bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant rounded-2xl p-gutter-lg md:p-gutter-xl flex flex-col items-center text-center gap-gutter-md shadow-sm">
@@ -14,7 +18,7 @@ export function OfflinePage() {
           <RiskBadge level="caution" label="Offline" icon="cloud_off" />
           <RiskBadge level="safe" label="Saved" />
           <span className="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
-            Last synced 10:30
+            Saved {savedTime}
           </span>
         </div>
         <h1 className="font-display text-headline-md font-extrabold text-light-on-surface dark:text-dark-on-surface">
@@ -34,7 +38,7 @@ export function OfflinePage() {
             Nearest shelter: Lokmanya Cooling Centre (450 m)
           </p>
           <p className="font-mono text-label-md text-light-on-surface dark:text-dark-on-surface font-bold">
-            Helplines: 112 • 108 • 101 • 1078
+            Helplines: {nums.general} • {nums.ambulance} • {nums.fire} • {nums.disaster}
           </p>
         </div>
         <div className="flex flex-wrap items-center justify-center gap-3 pt-2 w-full">

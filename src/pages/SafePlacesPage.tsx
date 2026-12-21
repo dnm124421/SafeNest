@@ -32,7 +32,7 @@ const PLACES: SafePlace[] = [
     cropClass: 'object-left',
     tags: ['Drinking water', 'Wheelchair'],
     details: 'Open 09:00–21:00 • Capacity 80 • Verified today • Demo',
-    phone: '02025550101',
+    phone: '112',
   },
   {
     id: 'clinic',
@@ -45,7 +45,7 @@ const PLACES: SafePlace[] = [
     cropClass: 'object-center',
     tags: ['First aid', 'ORS stock'],
     details: 'Open 24h emergency • Verified yesterday • Demo',
-    phone: '02025550102',
+    phone: '108',
   },
   {
     id: 'saraswati',
@@ -58,7 +58,7 @@ const PLACES: SafePlace[] = [
     cropClass: 'object-right',
     tags: ['High ground', '200 beds'],
     details: 'Flood shelter • Backup generator • Demo',
-    phone: '02025550103',
+    phone: '1078',
   },
 ];
 

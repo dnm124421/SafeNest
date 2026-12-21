@@ -3,6 +3,8 @@ import { useLocation } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import Lenis from 'lenis';
 import { Navbar } from './Navbar';
+import { EmergencyNumbersBar } from './EmergencyNumbersBar';
+import { OfflineBanner } from '../ui/OfflineBanner';
 import { MobileBottomNav } from './MobileBottomNav';
 import { ScrollProgressBar } from './ScrollProgressBar';
 import { FloatingSOS } from './FloatingSOS';
@@ -45,6 +47,8 @@ export function Layout({ children }: { children: React.ReactNode }) {
     <div className="min-h-screen flex flex-col overflow-x-clip bg-light-background dark:bg-dark-background text-light-on-background dark:text-dark-on-background">
       <ScrollProgressBar />
       <Navbar />
+      <EmergencyNumbersBar />
+      <OfflineBanner />
 
       <motion.div
         key={pathname}
