@@ -1,4 +1,5 @@
 import React from 'react';
+import { Phone } from 'lucide-react';
 import { getEmergencyNumbers } from '../../utils/emergencyNumbers';
 
 /**
@@ -15,42 +16,40 @@ export function EmergencyNumbersBar() {
       className="bg-light-surface-container dark:bg-dark-surface-container border-b border-light-outline-variant dark:border-dark-outline-variant"
     >
       <div className="max-w-7xl mx-auto px-3 md:px-page-margin-desktop py-1.5 flex items-center justify-between gap-2 overflow-x-auto">
-        <span className="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant whitespace-nowrap shrink-0">
-          India Helplines:
+        <span className="font-mono text-[11px] uppercase tracking-wider text-light-on-surface-variant dark:text-dark-on-surface-variant whitespace-nowrap shrink-0">
+          India Helplines
         </span>
-        <div className="flex items-center gap-2 md:gap-3 font-mono text-label-sm font-bold tabular-nums shrink-0">
+        <div className="flex items-center gap-2 font-mono text-label-sm font-bold tabular-nums shrink-0">
           <a
             href={`tel:${nums.general}`}
-            className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-risk-severe text-on-risk-severe whitespace-nowrap"
+            className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-risk-severe text-on-risk-severe whitespace-nowrap"
           >
-            <span className="material-symbols-outlined text-[14px]" aria-hidden="true">
-              call
-            </span>
+            <Phone className="w-3 h-3" aria-hidden="true" />
             <span>SOS {nums.general}</span>
           </a>
           <a
             href={`tel:${nums.ambulance}`}
-            className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface whitespace-nowrap"
+            className="px-2.5 py-0.5 rounded-full bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface whitespace-nowrap"
           >
-            <span>Ambulance {nums.ambulance}</span>
+            Ambulance {nums.ambulance}
           </a>
           <a
             href={`tel:${nums.fire}`}
-            className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface whitespace-nowrap"
+            className="px-2.5 py-0.5 rounded-full bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface whitespace-nowrap"
           >
-            <span>Fire {nums.fire}</span>
+            Fire {nums.fire}
           </a>
           <a
             href={`tel:${nums.police}`}
-            className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface whitespace-nowrap"
+            className="px-2.5 py-0.5 rounded-full bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface whitespace-nowrap"
           >
-            <span>Police {nums.police}</span>
+            Police {nums.police}
           </a>
           <a
             href={`tel:${nums.disaster}`}
-            className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface whitespace-nowrap"
+            className="px-2.5 py-0.5 rounded-full bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface whitespace-nowrap"
           >
-            <span>Disaster {nums.disaster}</span>
+            Disaster {nums.disaster}
           </a>
         </div>
       </div>

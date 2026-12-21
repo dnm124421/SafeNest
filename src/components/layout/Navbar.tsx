@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Link, NavLink } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
+import { ArrowUpRight, Moon, ShieldCheck, Sun } from 'lucide-react';
 import { useTheme } from '../../context/ThemeContext';
 import { useNetwork } from '../../hooks/useNetwork';
 import { setAppLanguage } from '../../i18n';
@@ -43,29 +44,27 @@ export function Navbar() {
         hidden ? '-translate-y-full' : 'translate-y-0'
       }`}
     >
-      <div className="max-w-7xl mx-auto px-3 md:px-page-margin-desktop py-2.5 md:py-gutter-md flex items-center justify-between gap-2 md:gap-gutter-md">
-        <Link to="/" className="flex items-center gap-2 md:gap-gutter-sm shrink-0">
-          <span className="inline-flex items-center justify-center w-8 h-8 md:w-10 md:h-10 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary">
-            <span className="material-symbols-outlined text-title-md md:text-title-lg" aria-hidden="true">
-              shield
-            </span>
+      <div className="max-w-7xl mx-auto px-3 md:px-page-margin-desktop py-2.5 md:py-3.5 flex items-center justify-between gap-2 md:gap-gutter-md">
+        <Link to="/" className="flex items-center gap-2.5 shrink-0">
+          <span className="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary">
+            <ShieldCheck className="w-5 h-5" aria-hidden="true" />
           </span>
-          <span className="font-title text-title-md md:text-title-lg text-light-on-surface dark:text-dark-on-surface whitespace-nowrap">
+          <span className="font-title text-title-md md:text-title-lg tracking-tight text-light-on-surface dark:text-dark-on-surface whitespace-nowrap">
             SurakshaSetu
           </span>
         </Link>
 
-        <nav aria-label="Primary navigation" className="hidden lg:flex items-center gap-gutter-lg">
+        <nav aria-label="Primary navigation" className="hidden lg:flex items-center gap-6">
           {NAV_ITEMS.map((item) => (
             <NavLink
               key={item.to}
               to={item.to}
               end={item.to === '/'}
               className={({ isActive }) =>
-                `font-label text-label-md transition-colors duration-state-change ${
+                `font-label text-label-md transition-colors duration-state-change py-1 border-b-2 ${
                   isActive
-                    ? 'text-light-primary dark:text-dark-primary font-bold'
-                    : 'text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary'
+                    ? 'text-light-primary dark:text-dark-primary border-light-primary dark:border-dark-primary font-bold'
+                    : 'text-light-on-surface-variant dark:text-dark-on-surface-variant border-transparent hover:text-light-on-surface dark:hover:text-dark-on-surface'
                 }`
               }
             >
@@ -74,7 +73,7 @@ export function Navbar() {
           ))}
         </nav>
 
-        <div className="flex items-center gap-1.5 md:gap-gutter-sm shrink-0">
+        <div className="flex items-center gap-1.5 md:gap-2 shrink-0">
           <button
             type="button"
             onClick={() => {
@@ -83,13 +82,14 @@ export function Navbar() {
               setAppLanguage(next);
             }}
             aria-label="Switch language (English, Hindi, Marathi)"
-            className="inline-flex items-center justify-center min-h-[40px] md:min-h-[44px] px-2.5 md:px-3 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant font-mono text-label-sm font-bold text-light-on-surface dark:text-dark-on-surface cursor-pointer"
+            className="inline-flex items-center justify-center min-h-[40px] md:min-h-[44px] px-2.5 md:px-3 rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant font-mono text-label-sm font-bold text-light-on-surface dark:text-dark-on-surface cursor-pointer hover:border-light-primary"
           >
             {(i18n.language || 'en').split('-')[0].toUpperCase()}
           </button>
+
           <Link
             to="/offline"
-            className="hidden sm:inline-flex items-center gap-1.5 min-h-[44px] px-3 py-2 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface-variant dark:text-dark-on-surface-variant font-mono text-mono-md whitespace-nowrap hover:border-light-primary transition-colors duration-state-change"
+            className="hidden sm:inline-flex items-center gap-1.5 min-h-[44px] px-3 py-1.5 rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface-variant dark:text-dark-on-surface-variant font-mono text-label-sm whitespace-nowrap hover:border-light-primary transition-colors duration-state-change"
             title="View offline mode status"
           >
             <span className={`w-2 h-2 rounded-full ${isOnline ? 'bg-risk-safe' : 'bg-risk-caution'}`} />
@@ -100,21 +100,21 @@ export function Navbar() {
             type="button"
             onClick={toggleTheme}
             aria-label={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
-            className="inline-flex items-center justify-center w-10 h-10 md:w-12 md:h-12 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface hover:border-light-primary transition-colors duration-state-change cursor-pointer"
+            className="inline-flex items-center justify-center w-10 h-10 md:w-11 md:h-11 rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface hover:border-light-primary transition-colors duration-state-change cursor-pointer"
           >
-            <span className="material-symbols-outlined text-title-md" aria-hidden="true">
-              {theme === 'dark' ? 'light_mode' : 'dark_mode'}
-            </span>
+            {theme === 'dark' ? (
+              <Sun className="w-4 h-4" aria-hidden="true" />
+            ) : (
+              <Moon className="w-4 h-4" aria-hidden="true" />
+            )}
           </button>
 
           <Link
             to="/sos"
-            className="inline-flex items-center gap-1 md:gap-1.5 min-h-[44px] md:min-h-[48px] px-3 md:px-5 py-1.5 md:py-2 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-sm md:text-label-md whitespace-nowrap hover:opacity-95 transition-opacity duration-state-change"
+            className="inline-flex items-center gap-1 min-h-[40px] md:min-h-[44px] px-3.5 md:px-4 py-1.5 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-sm md:text-label-md whitespace-nowrap hover:opacity-95 transition-opacity duration-state-change"
           >
             <span>Report / SOS</span>
-            <span className="material-symbols-outlined text-label-md md:text-label-lg" aria-hidden="true">
-              north_east
-            </span>
+            <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
           </Link>
         </div>
       </div>

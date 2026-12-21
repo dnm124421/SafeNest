@@ -1,5 +1,16 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
+import {
+  ArrowUpRight,
+  Building2,
+  Check,
+  Download,
+  HeartPulse,
+  Phone,
+  ShieldCheck,
+  Snowflake,
+  Waves,
+} from 'lucide-react';
 import { RiskBadge, RiskLevel } from '../components/ui/RiskBadge';
 import { EyebrowHeading } from '../components/ui/EyebrowHeading';
 import { LocationPrivacyCard } from '../components/domain/LocationPrivacyCard';
@@ -13,11 +24,10 @@ interface SafePlace {
   distance: string;
   statusLevel: RiskLevel;
   statusLabel: string;
-  statusIcon: string;
-  cropClass: string;
   tags: string[];
   details: string;
   phone: string;
+  Icon: React.ComponentType<{ className?: string }>;
 }
 
 const PLACES: SafePlace[] = [
@@ -28,11 +38,10 @@ const PLACES: SafePlace[] = [
     distance: '450 m',
     statusLevel: 'safe',
     statusLabel: 'Open',
-    statusIcon: 'check_circle',
-    cropClass: 'object-left',
     tags: ['Drinking water', 'Wheelchair'],
     details: 'Open 09:00–21:00 • Capacity 80 • Verified today • Demo',
     phone: '112',
+    Icon: Snowflake,
   },
   {
     id: 'clinic',
@@ -41,11 +50,10 @@ const PLACES: SafePlace[] = [
     distance: '900 m',
     statusLevel: 'caution',
     statusLabel: 'Call first',
-    statusIcon: 'info',
-    cropClass: 'object-center',
     tags: ['First aid', 'ORS stock'],
     details: 'Open 24h emergency • Verified yesterday • Demo',
     phone: '108',
+    Icon: HeartPulse,
   },
   {
     id: 'saraswati',
@@ -54,27 +62,26 @@ const PLACES: SafePlace[] = [
     distance: '1.2 km',
     statusLevel: 'safe',
     statusLabel: 'Open',
-    statusIcon: 'check_circle',
-    cropClass: 'object-right',
     tags: ['High ground', '200 beds'],
     details: 'Flood shelter • Backup generator • Demo',
     phone: '1078',
+    Icon: Building2,
   },
 ];
 
 const HELPLINES = [
-  { label: 'Emergency', num: '112', primary: true, icon: 'call', iconColor: 'text-risk-severe' },
-  { label: 'Ambulance', num: '108', primary: false, icon: 'medical_services', iconColor: 'text-light-primary dark:text-dark-primary' },
-  { label: 'Fire', num: '101', primary: false, icon: 'local_fire_department', iconColor: 'text-risk-high' },
-  { label: 'Disaster', num: '1078', primary: false, icon: 'support_agent', iconColor: 'text-light-primary dark:text-dark-primary' },
+  { label: 'Emergency', num: '112', primary: true },
+  { label: 'Ambulance', num: '108', primary: false },
+  { label: 'Fire', num: '101', primary: false },
+  { label: 'Disaster', num: '1078', primary: false },
 ];
 
-const FILTERS: { kind: PlaceKind; label: string; icon: string }[] = [
-  { kind: 'all', label: 'All stops (3)', icon: 'apps' },
-  { kind: 'cooling', label: 'Cooling centre', icon: 'ac_unit' },
-  { kind: 'hospital', label: 'Hospital', icon: 'local_hospital' },
-  { kind: 'shelter', label: 'Shelter', icon: 'night_shelter' },
-  { kind: 'water', label: 'Water point', icon: 'water_drop' },
+const FILTERS: { kind: PlaceKind; label: string }[] = [
+  { kind: 'all', label: 'All stops (3)' },
+  { kind: 'cooling', label: 'Cooling centre' },
+  { kind: 'hospital', label: 'Hospital' },
+  { kind: 'shelter', label: 'Shelter' },
+  { kind: 'water', label: 'Water point' },
 ];
 
 export function SafePlacesPage() {
@@ -84,119 +91,85 @@ export function SafePlacesPage() {
   const visible = kind === 'all' ? PLACES : PLACES.filter((p) => p.kind === kind);
 
   return (
-    <div>
-      {/* Illustrated Landscape Hero */}
-      <section className="relative overflow-hidden border-b border-light-outline-variant dark:border-dark-outline-variant min-h-[180px] flex items-center">
-        <img
-          src="/images/safe_places_helplines_desktop/embedded_1.png"
-          alt=""
-          className="absolute inset-0 w-full h-full object-cover"
-        />
-        <div className="absolute inset-0 bg-dusk-deep/65" aria-hidden="true" />
-
-        <div className="relative z-10 max-w-7xl w-full mx-auto px-page-margin md:px-page-margin-desktop py-gutter-lg md:py-gutter-xl flex flex-col gap-gutter-sm md:gap-gutter-md">
-          <div className="flex items-center gap-3">
-            <span className="w-6 md:w-8 h-0.5 bg-white" />
-            <span className="font-label text-label-sm uppercase tracking-eyebrow text-white/90">SAFE PLACES</span>
-          </div>
-          <h1 className="font-display text-headline-lg-mobile md:text-headline-lg font-extrabold text-white leading-tight tracking-tight">
-            Help is <span className="font-serif italic font-semibold text-blue-200">close.</span>
-          </h1>
-          <p className="font-body text-body-md md:text-body-lg text-white/90 max-w-xl">
-            Cooling centres, shelters, hospitals, and verified water points near Ward 4.
-          </p>
-        </div>
-      </section>
-
-      {/* Helplines 4-Column Row (SAFETY EXCEPTION: Clean, instant, zero animation) */}
+    <div className="pb-24 lg:pb-0">
+      {/* Compact Editorial Header */}
       <section className="bg-light-surface dark:bg-dark-surface border-b border-light-outline-variant dark:border-dark-outline-variant">
-        <div className="max-w-7xl mx-auto px-page-margin md:px-page-margin-desktop py-gutter-lg md:py-gutter-xl grid grid-cols-2 lg:grid-cols-4 gap-gutter-sm md:gap-gutter-md">
+        <div className="max-w-7xl mx-auto px-page-margin md:px-page-margin-desktop py-5 flex flex-wrap items-center justify-between gap-4">
+          <div>
+            <span className="font-mono text-[11px] uppercase tracking-eyebrow text-light-primary dark:text-dark-primary font-bold">
+              SAFE PLACES &amp; HELPLINES
+            </span>
+            <h1 className="font-display text-headline-lg-mobile md:text-headline-md font-extrabold text-light-on-surface dark:text-dark-on-surface leading-tight mt-0.5">
+              Help is <span className="font-serif italic font-semibold text-light-primary dark:text-dark-primary">close.</span>
+            </h1>
+          </div>
+
+          <Link
+            to="/map"
+            className="inline-flex items-center gap-1.5 min-h-[44px] px-4 py-2 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-primary dark:text-dark-primary font-label text-label-md"
+          >
+            <span>View map</span>
+            <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+          </Link>
+        </div>
+
+        {/* Streamlined 4-Helpline Ledger */}
+        <div className="max-w-7xl mx-auto px-page-margin md:px-page-margin-desktop pb-4 grid grid-cols-2 lg:grid-cols-4 gap-2.5">
           {HELPLINES.map((h) => (
-            <div
+            <a
               key={h.num}
-              className="bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant rounded-2xl p-gutter-md md:p-gutter-lg flex flex-col sm:flex-row sm:items-center justify-between gap-3"
+              href={`tel:${h.num}`}
+              className={`rounded-xl px-4 py-3 flex items-center justify-between gap-2 border ${
+                h.primary
+                  ? 'bg-risk-severe text-on-risk-severe border-risk-severe'
+                  : 'bg-light-surface-container dark:bg-dark-surface-container border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface'
+              }`}
             >
               <div>
-                <span className="font-label text-label-sm md:text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
-                  {h.label}
-                </span>
-                <p className="font-mono text-headline-md md:text-headline-lg-mobile font-bold tabular-nums text-light-on-surface dark:text-dark-on-surface">
-                  {h.num}
-                </p>
+                <span className="block font-label text-[11px] opacity-85">{h.label}</span>
+                <span className="font-mono text-title-lg font-bold tabular-nums">{h.num}</span>
               </div>
-              <a
-                href={`tel:${h.num}`}
-                className={`inline-flex items-center justify-center gap-1.5 min-h-[44px] md:min-h-[48px] px-4 py-2 rounded-full font-label text-label-md ${
-                  h.primary
-                    ? 'bg-risk-severe text-on-risk-severe'
-                    : 'bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary'
-                }`}
-              >
-                <span className="material-symbols-outlined text-label-lg" aria-hidden="true">
-                  call
-                </span>
-                <span>Call</span>
-              </a>
-            </div>
+              <Phone className="w-4 h-4 shrink-0" aria-hidden="true" />
+            </a>
           ))}
         </div>
       </section>
 
-      <main className="max-w-7xl mx-auto px-page-margin md:px-page-margin-desktop py-gutter-lg md:py-gutter-xl flex flex-col gap-gutter-xl md:gap-gutter-2xl">
-        {/* Nearby Places Header + Filter Chips */}
-        <section className="flex flex-col gap-gutter-md md:gap-gutter-lg">
-          <div className="flex flex-wrap items-center justify-between gap-gutter-md">
+      <main className="max-w-7xl mx-auto px-page-margin md:px-page-margin-desktop py-gutter-lg md:py-gutter-xl flex flex-col gap-gutter-xl">
+        <section className="flex flex-col gap-4">
+          <div className="flex flex-wrap items-center justify-between gap-3">
             <EyebrowHeading
               eyebrow="NEARBY PLACES"
               title={
                 <>
-                  Verified{' '}
-                  <span className="font-serif italic font-semibold text-light-primary dark:text-dark-primary">
-                    safe stops.
-                  </span>
+                  Verified <span className="font-serif italic font-semibold text-light-primary dark:text-dark-primary">safe stops.</span>
                 </>
               }
             />
-            <Link
-              to="/map"
-              className="inline-flex items-center gap-1.5 min-h-[48px] px-5 py-2.5 rounded-full bg-light-surface dark:bg-dark-surface border border-light-outline dark:border-dark-outline text-light-primary dark:text-dark-primary font-label text-label-lg"
-            >
-              <span>View map</span>
-              <span className="material-symbols-outlined text-title-md" aria-hidden="true">
-                north_east
-              </span>
-            </Link>
-          </div>
-
-          <div className="flex items-center gap-2 overflow-x-auto pb-1">
-            {FILTERS.map((f) => {
-              const active = kind === f.kind;
-              return (
+            <div className="flex items-center gap-2 overflow-x-auto pb-1">
+              {FILTERS.map((f) => (
                 <button
                   key={f.kind}
                   type="button"
                   onClick={() => setKind(f.kind)}
-                  className={`inline-flex items-center gap-1.5 min-h-[44px] px-4 py-2 rounded-full font-label text-label-md whitespace-nowrap shrink-0 cursor-pointer transition-colors duration-state-change ${
-                    active
+                  className={`min-h-[40px] px-4 py-1.5 rounded-full font-label text-label-sm whitespace-nowrap shrink-0 cursor-pointer ${
+                    kind === f.kind
                       ? 'bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary'
                       : 'bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface'
                   }`}
                 >
-                  <span className="material-symbols-outlined text-label-lg" aria-hidden="true">
-                    {f.icon}
-                  </span>
-                  <span>{f.label}</span>
+                  {f.label}
                 </button>
-              );
-            })}
+              ))}
+            </div>
           </div>
 
           {visible.length === 0 ? (
-            <div className="bg-light-surface dark:bg-dark-surface border border-dashed border-light-outline dark:border-dark-outline rounded-2xl p-gutter-xl flex flex-col items-center text-center gap-3">
+            <div className="bg-light-surface dark:bg-dark-surface border border-dashed border-light-outline dark:border-dark-outline rounded-xl p-8 flex flex-col items-center text-center gap-3">
               <img
                 src="/images/safe_places_helplines_desktop/image_2.png"
                 alt="No matching safe places found"
-                className="w-40 h-28 object-contain"
+                className="w-36 h-24 object-contain"
               />
               <p className="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">
                 No water points listed in this demo filter
@@ -206,69 +179,52 @@ export function SafePlacesPage() {
               </p>
             </div>
           ) : (
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-gutter-md md:gap-gutter-lg">
-              {visible.map((p) => (
-                <article
-                  key={p.id}
-                  className="bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant rounded-2xl overflow-hidden flex flex-col shadow-sm"
-                >
-                  <div className="h-36 md:h-40 bg-light-surface-container dark:bg-dark-surface-container relative overflow-hidden">
-                    <img
-                      src="/images/safe_places_helplines_desktop/image_1.png"
-                      alt=""
-                      className={`w-full h-full object-cover ${p.cropClass}`}
-                    />
-                    <span className="absolute top-3 left-3 font-mono text-label-sm tabular-nums px-3 py-1 rounded-full bg-light-surface/95 text-light-on-surface border border-light-outline-variant">
-                      {p.distance}
+            <div className="bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant rounded-xl divide-y divide-light-outline-variant dark:divide-dark-outline-variant overflow-hidden">
+              {visible.map(({ id, name, distance, statusLevel, statusLabel, tags, details, phone, Icon }) => (
+                <article key={id} className="p-4 md:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                  <div className="flex items-start gap-3.5">
+                    <span className="w-10 h-10 rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-center shrink-0">
+                      <Icon className="w-5 h-5 text-light-primary dark:text-dark-primary" aria-hidden="true" />
                     </span>
-                    <RiskBadge
-                      level={p.statusLevel}
-                      label={p.statusLabel}
-                      icon={p.statusIcon}
-                      className="absolute top-3 right-3"
-                    />
-                    <span className="absolute bottom-2 right-2 px-2 py-0.5 rounded-full bg-light-surface/90 text-light-on-surface-variant font-mono text-[11px]">
-                      Illustration • Demo
-                    </span>
-                  </div>
-                  <div className="p-gutter-md md:p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
-                    <div className="flex flex-col gap-2">
-                      <h3 className="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">
-                        {p.name}
-                      </h3>
-                      <div className="flex flex-wrap gap-2">
-                        {p.tags.map((t) => (
+                    <div className="flex flex-col gap-1.5">
+                      <div className="flex flex-wrap items-center gap-2">
+                        <h3 className="font-title text-title-md md:text-title-lg text-light-on-surface dark:text-dark-on-surface">
+                          {name}
+                        </h3>
+                        <span className="font-mono text-label-sm tabular-nums text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                          • {distance}
+                        </span>
+                        <RiskBadge level={statusLevel} label={statusLabel} />
+                      </div>
+                      <div className="flex flex-wrap gap-1.5">
+                        {tags.map((t) => (
                           <span
                             key={t}
-                            className="px-2.5 py-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant"
+                            className="px-2 py-0.5 rounded bg-light-surface-container dark:bg-dark-surface-container font-mono text-[11px] text-light-on-surface-variant dark:text-dark-on-surface-variant"
                           >
                             {t}
                           </span>
                         ))}
                       </div>
-                      <details className="pt-1">
-                        <summary className="font-label text-label-md text-light-primary dark:text-dark-primary cursor-pointer">
-                          Hours &amp; details
-                        </summary>
-                        <p className="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1">
-                          {p.details}
-                        </p>
-                      </details>
+                      <p className="font-body text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                        {details}
+                      </p>
                     </div>
-                    <div className="flex items-center gap-2 pt-3 border-t border-light-outline-variant dark:border-dark-outline-variant">
-                      <a
-                        href={`tel:${p.phone}`}
-                        className="flex-1 inline-flex items-center justify-center gap-1.5 min-h-[48px] px-4 py-2 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline text-light-on-surface dark:text-dark-on-surface font-label text-label-md"
-                      >
-                        Call
-                      </a>
-                      <Link
-                        to="/map"
-                        className="flex-1 inline-flex items-center justify-center gap-1.5 min-h-[48px] px-4 py-2 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-md"
-                      >
-                        Go
-                      </Link>
-                    </div>
+                  </div>
+
+                  <div className="flex items-center gap-2 shrink-0">
+                    <a
+                      href={`tel:${phone}`}
+                      className="inline-flex items-center justify-center gap-1.5 min-h-[44px] px-4 py-2 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline text-light-on-surface dark:text-dark-on-surface font-label text-label-md"
+                    >
+                      Call {phone}
+                    </a>
+                    <Link
+                      to="/map"
+                      className="inline-flex items-center justify-center gap-1.5 min-h-[44px] px-4 py-2 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-md"
+                    >
+                      Go
+                    </Link>
                   </div>
                 </article>
               ))}
@@ -276,13 +232,12 @@ export function SafePlacesPage() {
           )}
         </section>
 
-        {/* Offline & Location Privacy Row */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-gutter-md md:gap-gutter-lg">
-          <section className="bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant rounded-2xl p-gutter-md md:p-gutter-lg flex items-center gap-4 shadow-sm">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
+          <section className="bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant rounded-xl p-5 flex items-center gap-4">
             <img
               src="/images/safe_places_helplines_desktop/embedded_2.png"
               alt="Saved offline emergency card"
-              className="w-20 h-20 md:w-24 md:h-24 object-contain rounded-xl bg-light-surface-container dark:bg-dark-surface-container shrink-0"
+              className="w-20 h-20 object-contain rounded-lg bg-light-surface-container dark:bg-dark-surface-container shrink-0"
             />
             <div className="flex-1 flex flex-col gap-2">
               <div className="flex items-center gap-2">
@@ -300,11 +255,9 @@ export function SafePlacesPage() {
               <button
                 type="button"
                 onClick={() => setSavedCard(true)}
-                className="self-start inline-flex items-center gap-2 min-h-[48px] px-5 py-2 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-md cursor-pointer"
+                className="self-start inline-flex items-center gap-2 min-h-[44px] px-5 py-2 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-md cursor-pointer"
               >
-                <span className="material-symbols-outlined text-title-md" aria-hidden="true">
-                  {savedCard ? 'check' : 'download'}
-                </span>
+                {savedCard ? <Check className="w-4 h-4" /> : <Download className="w-4 h-4" />}
                 <span>{savedCard ? 'Saved on device ✓' : 'Save on device'}</span>
               </button>
             </div>
