@@ -3,7 +3,6 @@ import { MapContainer, TileLayer, Marker, Popup, useMap, useMapEvents } from 're
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import { EmergencyFacility } from '../../utils/bundledFacilities';
-import { useTheme } from '../../context/ThemeContext';
 
 const USER_ICON = L.divIcon({
   className: '',
@@ -54,14 +53,10 @@ interface RealMapProps {
 }
 
 /**
- * Leaflet + OpenStreetMap / CartoDB map (adapted from RoadSOS, MIT License).
+ * Leaflet + OpenStreetMap map (adapted from RoadSOS, MIT License).
  */
 export function RealMap({ lat, lon, contacts, onMapTap }: RealMapProps) {
-  const { theme } = useTheme();
-  const tileUrl =
-    theme === 'dark'
-      ? 'https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png'
-      : 'https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png';
+  const tileUrl = 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
 
   const icons = useMemo(
     () => ({
