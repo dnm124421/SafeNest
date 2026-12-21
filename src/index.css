@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    overflow-x: clip;
+    scroll-behavior: auto;
+  }
+
+  body {
+    @apply bg-light-background text-light-on-background dark:bg-dark-background dark:text-dark-on-background font-body antialiased;
+  }
+
+  :focus-visible {
+    outline: 2px solid #1D4ED8;
+    outline-offset: 2px;
+  }
+
+  .dark :focus-visible {
+    outline: 2px solid #93C5FD;
+    outline-offset: 2px;
+  }
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+.hero-scrim {
+  background: linear-gradient(
+    180deg,
+    rgba(15, 23, 42, 0.78) 0%,
+    rgba(30, 58, 138, 0.45) 38%,
+    rgba(30, 58, 138, 0) 62%
+  );
+}
+
+.dark .hero-scrim {
+  background: linear-gradient(
+    180deg,
+    rgba(11, 19, 38, 0.88) 0%,
+    rgba(15, 23, 42, 0.6) 45%,
+    rgba(15, 23, 42, 0.15) 75%
+  );
+}
+
+/* Reduced motion & safety guarantee: content is never trapped invisible */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
